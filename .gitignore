@@ -1,0 +1,6 @@
+# Raw dataset belongs to its original author: do not commit it (see data/README.md)
+data/*.jsonl
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.venv/
