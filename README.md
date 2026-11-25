@@ -32,9 +32,9 @@ report/      paper and slides
 | Notebook | Content | RQ |
 |---|---|---|
 | `01_data_inspection.ipynb` | size, quality, language, duplicates, label noise | all |
-| `02_eda_rq1.ipynb` | skills, seniority, work model (to be added) | RQ1 |
+| `02_eda_rq1.ipynb` | skills, seniority, work model | RQ1 |
 | `03_lda_model_selection.ipynb` | preprocessing, K sweep, coherence, stability | RQ2 |
-| `04_interpretation_rq3.ipynb` | topic naming, topic x role / seniority / source (to be added) | RQ3 |
+| `04_interpretation_rq3.ipynb` | topic x role / seniority / source, robustness checks | RQ3 |
 
 ## How to reproduce
 ```bash
