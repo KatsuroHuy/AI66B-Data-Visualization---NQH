@@ -1,627 +1,627 @@
-site,title_cleaned,role,seniority_group,work_model,topic_0_GenAI / LLM apps,topic_1_Data engineering,topic_2_BI & reporting,topic_3_ML / DL / CV,dominant_topic
-itviec,AI Software Engineer,AI Engineer,,On-site,0.8909,0.0013,0.001,0.1068,GenAI / LLM apps
-itviec,Agentic AI Backend Engineer,AI Engineer,,On-site,0.9596,0.0015,0.0011,0.0378,GenAI / LLM apps
-itviec,AI Expert,AI Engineer,Senior+,On-site,0.4312,0.0026,0.528,0.0382,BI & reporting
-itviec,AI Expert,AI Engineer,Senior+,On-site,0.4733,0.0033,0.4235,0.1,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,Entry,On-site,0.1202,0.002,0.0015,0.8763,ML / DL / CV
-itviec,AI Engineer,AI Engineer,,On-site,0.0201,0.0016,0.0012,0.9771,ML / DL / CV
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.074,0.002,0.0015,0.9224,ML / DL / CV
-itviec,Data Governance Specialist,Other,,On-site,0.005,0.7109,0.2823,0.0018,Data engineering
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.9949,0.0022,0.0016,0.0013,GenAI / LLM apps
-itviec,Data Steward,Other,Entry,On-site,0.0047,0.6273,0.3664,0.0017,Data engineering
-itviec,Data Governance Expert,Other,Senior+,On-site,0.0045,0.7683,0.226,0.0013,Data engineering
-itviec,Data Scientist,Data Scientist,Senior+,On-site,0.2632,0.0015,0.0011,0.7342,ML / DL / CV
-itviec,Data Engineer,Data Engineer,Mid,On-site,0.0052,0.6246,0.2767,0.0935,Data engineering
-itviec,Data Engineer,Data Engineer,Mid,On-site,0.0039,0.993,0.0017,0.0013,Data engineering
-itviec,Data Analyst,Data / BI Analyst,Mid,Hybrid,0.0484,0.0292,0.9214,0.0009,BI & reporting
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.795,0.2035,0.0008,0.0007,GenAI / LLM apps
-itviec,Head of AI,AI Engineer,Senior+,On-site,0.7556,0.0022,0.2411,0.0012,GenAI / LLM apps
-itviec,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0038,0.0021,0.9929,0.0012,BI & reporting
-itviec,Data Engineer,Data Engineer,,On-site,0.0048,0.9067,0.0021,0.0864,Data engineering
-itviec,AI Solution Architect,AI Engineer,Senior+,On-site,0.9935,0.0044,0.0012,0.001,GenAI / LLM apps
-itviec,Data Analyst,Data / BI Analyst,Entry,On-site,0.0043,0.0537,0.9406,0.0013,BI & reporting
-itviec,AI Engineer,AI Engineer,Senior+,Hybrid,0.9066,0.0914,0.0011,0.0009,GenAI / LLM apps
-itviec,Credit Risk Model Validation,Other,Mid,On-site,0.1729,0.0015,0.8247,0.0009,BI & reporting
-itviec,Analytics Engineer,Data Engineer,Senior+,On-site,0.4096,0.5887,0.0009,0.0007,Data engineering
-itviec,Data Scientist,Data Scientist,Senior+,Hybrid,0.637,0.0014,0.1088,0.2528,GenAI / LLM apps
-itviec,Data Scientist,Data Scientist,Senior+,On-site,0.5548,0.0013,0.3298,0.1141,GenAI / LLM apps
-itviec,Solution Architect,Other,Senior+,On-site,0.0021,0.8344,0.1629,0.0007,Data engineering
-itviec,AI Engineer,AI Engineer,Mid,On-site,0.9669,0.0313,0.001,0.0008,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,,Unknown,0.3896,0.2597,0.1948,0.1558,GenAI / LLM apps
-itviec,Bridge System Engineer,Other,Mid,On-site,0.6704,0.0019,0.3266,0.001,GenAI / LLM apps
-itviec,Data Engineer,Data Engineer,Senior+,On-site,0.0045,0.993,0.0014,0.0011,Data engineering
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.9238,0.0749,0.0007,0.0006,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,Mid,On-site,0.7285,0.27,0.0009,0.0007,GenAI / LLM apps
-itviec,Data Scientist,Data Scientist,Mid,On-site,0.0034,0.0328,0.2514,0.7123,ML / DL / CV
-itviec,Data Quality Management Specialist,Other,Entry,On-site,0.005,0.9038,0.0894,0.0018,Data engineering
-itviec,Data Engineer,Data Engineer,,On-site,0.0048,0.1673,0.8263,0.0016,BI & reporting
-itviec,Fraud Detection Model Developer,Other,,On-site,0.0043,0.0025,0.5598,0.4334,BI & reporting
-itviec,Data Solutions Architect,Other,Senior+,Hybrid,0.3607,0.6369,0.0014,0.0011,Data engineering
-itviec,Data Engineer,Data Engineer,Senior+,On-site,0.002,0.9964,0.0009,0.0007,Data engineering
-itviec,AI Engineer,AI Engineer,Mid,Hybrid,0.9939,0.0027,0.0019,0.0015,GenAI / LLM apps
-itviec,Data Engineer,Data Engineer,Mid,On-site,0.0079,0.9877,0.0025,0.002,Data engineering
-itviec,Data Analyst,Data / BI Analyst,Senior+,On-site,0.3212,0.2721,0.406,0.0007,BI & reporting
-itviec,Master Data Management Specialist,Other,Senior+,On-site,0.0039,0.0869,0.908,0.0012,BI & reporting
-itviec,AI Engineer,AI Engineer,Mid,Hybrid,0.7933,0.0016,0.0011,0.2041,GenAI / LLM apps
-itviec,Solution Architect,Other,Senior+,On-site,0.0845,0.9137,0.001,0.0008,Data engineering
-itviec,Data Platform Engineer,Data Engineer,Senior+,On-site,0.0034,0.9944,0.0012,0.001,Data engineering
-itviec,ML Engineer,ML Engineer,Entry,Hybrid,0.1144,0.0017,0.1506,0.7333,ML / DL / CV
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.6256,0.0015,0.0011,0.3719,GenAI / LLM apps
-itviec,Data Analyst,Data / BI Analyst,Entry,On-site,0.5058,0.1713,0.3222,0.0007,GenAI / LLM apps
-itviec,Machine Learning Engineer,ML Engineer,Mid,On-site,0.0043,0.1198,0.5071,0.3688,BI & reporting
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.005,0.0023,0.0017,0.991,ML / DL / CV
-itviec,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.9977,0.001,0.0007,0.0006,GenAI / LLM apps
-itviec,AI Operations Manager,AI Engineer,Senior+,Hybrid,0.4719,0.054,0.4734,0.0007,BI & reporting
-itviec,AI Engineer,AI Engineer,Mid,Remote,0.9917,0.0036,0.0026,0.0021,GenAI / LLM apps
-itviec,Data Solutions Architect / Lead Data Engineer,Data Engineer,Senior+,On-site,0.0032,0.9947,0.0012,0.0009,Data engineering
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.7235,0.2336,0.0423,0.0007,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,Mid,On-site,0.3415,0.0016,0.1172,0.5397,ML / DL / CV
-itviec,Machine Learning Engineering Manager,ML Engineer,Senior+,On-site,0.003,0.0017,0.0012,0.994,ML / DL / CV
-itviec,Data Architect / Lead Data Engineer,Data Engineer,Senior+,On-site,0.0052,0.8106,0.1823,0.0018,Data engineering
-itviec,Business Model Validation Analyst,Data / BI Analyst,Senior+,On-site,0.0854,0.0033,0.7393,0.1721,BI & reporting
-itviec,Data Architect,Data Engineer,Senior+,On-site,0.003,0.7015,0.2946,0.0009,Data engineering
-itviec,AI Engineer,AI Engineer,Entry,On-site,0.0048,0.0026,0.0019,0.9907,ML / DL / CV
-itviec,Data Governance Specialist,Other,Senior+,On-site,0.0044,0.2777,0.7164,0.0014,BI & reporting
-itviec,Tech Lead AI Automation & E-commerce Platform,AI Engineer,Senior+,On-site,0.88,0.0015,0.1176,0.0008,GenAI / LLM apps
-itviec,AI Tech Lead,AI Engineer,Senior+,Hybrid,0.8989,0.0997,0.0008,0.0006,GenAI / LLM apps
-itviec,Data Governance Specialist,Other,Mid,On-site,0.0015,0.7172,0.2808,0.0005,Data engineering
-itviec,Software Engineer,Other,Senior+,On-site,0.0063,0.884,0.1078,0.0019,Data engineering
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.7312,0.2672,0.0009,0.0007,GenAI / LLM apps
-itviec,Data Engineer,Data Engineer,Senior+,Hybrid,0.0214,0.8507,0.1264,0.0015,Data engineering
-itviec,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.0033,0.0019,0.0013,0.9935,ML / DL / CV
-itviec,AI Automation Engineer,AI Engineer,,On-site,0.3789,0.001,0.6195,0.0006,BI & reporting
-itviec,AI Agent Engineer,AI Engineer,Entry,On-site,0.9975,0.0011,0.0008,0.0006,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,Senior+,Hybrid,0.8088,0.0021,0.1879,0.0012,GenAI / LLM apps
-itviec,AI Intern,AI Engineer,Entry,On-site,0.0187,0.0108,0.2114,0.7592,ML / DL / CV
-itviec,Forward Deployed Engineer,Other,,Hybrid,0.9639,0.0016,0.0335,0.0009,GenAI / LLM apps
-itviec,Data Science & Data Analytics/Data Engineering Intern,Data Scientist,Entry,On-site,0.019,0.1763,0.53,0.2747,BI & reporting
-itviec,AI Engineer,AI Engineer,Senior+,Hybrid,0.9976,0.0011,0.0008,0.0006,GenAI / LLM apps
-itviec,Data Engineer,Data Engineer,Senior+,On-site,0.004,0.9033,0.0015,0.0912,Data engineering
-itviec,AI Data Engineer,Data Engineer,Senior+,On-site,0.4218,0.5745,0.0021,0.0017,Data engineering
-itviec,AI Software Engineer,AI Engineer,,On-site,0.9952,0.0021,0.0015,0.0012,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,Entry,On-site,0.8521,0.0567,0.0018,0.0894,GenAI / LLM apps
-itviec,Data & AI Automation Intern,AI Engineer,Entry,On-site,0.2374,0.0026,0.7585,0.0015,BI & reporting
-itviec,Business Intelligence Developer,Data / BI Analyst,Mid,On-site,0.0049,0.2204,0.7729,0.0017,BI & reporting
-itviec,Applied AI Engineer,AI Engineer,Senior+,On-site,0.9972,0.0012,0.0009,0.0007,GenAI / LLM apps
-itviec,Data Engineer,Data Engineer,Senior+,On-site,0.0036,0.9297,0.0013,0.0655,Data engineering
-itviec,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.5237,0.1667,0.0848,0.2247,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.0067,0.0038,0.0028,0.9867,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.9963,0.0017,0.0012,0.0009,GenAI / LLM apps
-itviec,Master Data Specialist,Other,Mid,On-site,0.0042,0.0025,0.9919,0.0014,BI & reporting
-linkedin,Go Engineer,Other,Entry,Remote,0.9966,0.0015,0.0011,0.0009,GenAI / LLM apps
-itviec,AI Engineer,AI Engineer,Senior+,On-site,0.9968,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.8871,0.0049,0.0035,0.1044,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,Hybrid,0.9969,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,On-site,0.3653,0.0021,0.0015,0.6312,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Entry,On-site,0.5552,0.0053,0.0039,0.4356,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Entry,Unknown,0.6973,0.0023,0.0017,0.2987,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.9972,0.0012,0.0009,0.0007,GenAI / LLM apps
-linkedin,AI Research Scientist,AI Engineer,Senior+,Unknown,0.0061,0.0034,0.0025,0.988,ML / DL / CV
-linkedin,AI/ML Engineer,ML Engineer,Senior+,Hybrid,0.3706,0.0037,0.0026,0.6231,ML / DL / CV
-linkedin,Data Engineer,Data Engineer,Entry,Hybrid,0.138,0.8591,0.0016,0.0013,Data engineering
-linkedin,AI/ML Engineer,ML Engineer,Mid,On-site,0.9952,0.0021,0.0015,0.0012,GenAI / LLM apps
-linkedin,AI Software Engineer,AI Engineer,Mid,Unknown,0.7088,0.2897,0.0008,0.0006,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,,Unknown,0.0197,0.0016,0.0011,0.9776,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9955,0.002,0.0014,0.0011,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Entry,Unknown,0.0046,0.0696,0.0017,0.9241,ML / DL / CV
-linkedin,AI Research Intern,AI Engineer,Entry,On-site,0.3243,0.0024,0.0018,0.6715,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Entry,On-site,0.1804,0.0016,0.0012,0.8168,ML / DL / CV
-linkedin,"AI Engineer, Inference",AI Engineer,Senior+,Unknown,0.1367,0.0421,0.0013,0.8199,ML / DL / CV
-linkedin,Rust Engineer,Other,Entry,Remote,0.9963,0.0016,0.0012,0.0009,GenAI / LLM apps
-linkedin,AI Engineer Lead,AI Engineer,Senior+,Hybrid,0.9969,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,AI & Machine Learning Engineer,ML Engineer,Senior+,Remote,0.7758,0.0013,0.001,0.2219,GenAI / LLM apps
-linkedin,JavaScript Engineer,Other,Mid,Remote,0.9969,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,Data Scientist,Data Scientist,Senior+,Hybrid,0.818,0.0014,0.1211,0.0595,GenAI / LLM apps
-linkedin,AI Researcher,AI Engineer,Senior+,On-site,0.6302,0.0012,0.0009,0.3677,GenAI / LLM apps
-linkedin,Data Engineer,Data Engineer,,Unknown,0.0107,0.9816,0.0043,0.0034,Data engineering
-linkedin,Embedded AI Software Engineer,AI Engineer,Mid,On-site,0.0023,0.0014,0.001,0.9953,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.4484,0.1381,0.1262,0.2873,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,Hybrid,0.9963,0.0016,0.0012,0.0009,GenAI / LLM apps
-linkedin,C Engineer,Other,Senior+,Remote,0.9964,0.0016,0.0011,0.0009,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,,Unknown,0.004,0.0022,0.0016,0.9922,ML / DL / CV
-linkedin,Data Engineer,Data Engineer,Entry,Unknown,0.1941,0.4564,0.348,0.0014,Data engineering
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.0042,0.0019,0.0014,0.9925,ML / DL / CV
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.0025,0.0012,0.0009,0.9954,ML / DL / CV
-linkedin,AI Research Intern,AI Engineer,Entry,Unknown,0.0052,0.0029,0.0021,0.9898,ML / DL / CV
-linkedin,AI Model Reinforcement Specialist,AI Engineer,Entry,Unknown,0.6681,0.0024,0.3282,0.0013,GenAI / LLM apps
-linkedin,AI/ML Scientist,ML Engineer,Senior+,Unknown,0.8361,0.0013,0.0009,0.1617,GenAI / LLM apps
-linkedin,Software Developer,Other,Entry,Unknown,0.0058,0.1356,0.8569,0.0018,BI & reporting
-linkedin,Research Engineer,Other,,Remote,0.9945,0.0024,0.0017,0.0014,GenAI / LLM apps
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.2174,0.0226,0.0014,0.7586,ML / DL / CV
-linkedin,Data Engineer,Data Engineer,Mid,Hybrid,0.0072,0.9879,0.0027,0.0022,Data engineering
-linkedin,Analytics Engineer,Data Engineer,Senior+,Unknown,0.0283,0.9659,0.0032,0.0025,Data engineering
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.1895,0.0014,0.0011,0.808,ML / DL / CV
-linkedin,Data Engineer,Data Engineer,Mid,Unknown,0.0034,0.9941,0.0014,0.0011,Data engineering
-linkedin,Scala Engineer,Other,Senior+,Remote,0.9965,0.0015,0.0011,0.0009,GenAI / LLM apps
-linkedin,Software Engineer,Other,Senior+,Unknown,0.9973,0.0012,0.0008,0.0007,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Entry,Unknown,0.2765,0.0019,0.0013,0.7203,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,,On-site,0.0043,0.0024,0.0017,0.9916,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,Remote,0.8454,0.0014,0.001,0.1522,GenAI / LLM apps
-linkedin,Python Engineer,Other,Senior+,Remote,0.9959,0.0018,0.0013,0.001,GenAI / LLM apps
-linkedin,BI Engineer,Data / BI Analyst,Mid,Unknown,0.0039,0.7992,0.1958,0.0011,Data engineering
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.9387,0.0038,0.0027,0.0547,GenAI / LLM apps
-linkedin,Biomedical Engineer,Other,Mid,Unknown,0.93,0.0021,0.0667,0.0012,GenAI / LLM apps
-linkedin,Deep Learning Algorithm Engineer,ML Engineer,Senior+,Unknown,0.005,0.0023,0.0016,0.9911,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Mid,On-site,0.0035,0.2137,0.4904,0.2925,BI & reporting
-linkedin,Generative AI Engineer,AI Engineer,Senior+,Unknown,0.0596,0.0019,0.0014,0.9371,ML / DL / CV
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.8838,0.0008,0.0006,0.1148,GenAI / LLM apps
-linkedin,Data & Platform Engineer,Other,Mid,On-site,0.1212,0.8753,0.002,0.0016,Data engineering
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9973,0.0012,0.0008,0.0007,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,On-site,0.754,0.0011,0.0008,0.2441,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.997,0.0013,0.0009,0.0007,GenAI / LLM apps
-linkedin,AI Technical Lead,AI Engineer,Senior+,Unknown,0.9748,0.0227,0.0014,0.0011,GenAI / LLM apps
-linkedin,AI Developer,AI Engineer,Senior+,On-site,0.4873,0.0021,0.0015,0.5091,ML / DL / CV
-linkedin,Search Engine Evaluator,Other,Entry,Remote,0.5518,0.0033,0.0023,0.4426,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,On-site,0.958,0.0019,0.0391,0.0011,GenAI / LLM apps
-linkedin,Quality Analysis System Engineer,Other,,On-site,0.0055,0.0024,0.9907,0.0014,BI & reporting
-linkedin,Data Engineer,Data Engineer,Mid,Hybrid,0.2137,0.7306,0.0542,0.0015,Data engineering
-linkedin,Data Scientist,Data Scientist,Mid,On-site,0.4506,0.003,0.1685,0.378,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9935,0.0028,0.002,0.0016,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Hybrid,0.8306,0.007,0.1587,0.0037,GenAI / LLM apps
-linkedin,Ruby Engineer,Other,Entry,Remote,0.9964,0.0016,0.0011,0.0009,GenAI / LLM apps
-linkedin,AI Platform Engineer,AI Engineer,Senior+,Hybrid,0.2094,0.7889,0.0009,0.0007,Data engineering
-linkedin,Algorithm Research Engineer,Other,Senior+,On-site,0.2327,0.0024,0.2161,0.5488,ML / DL / CV
-linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0046,0.9921,0.0019,0.0015,Data engineering
-linkedin,Python and Kubernetes Software Engineer,Other,Mid,Remote,0.318,0.4252,0.0012,0.2556,Data engineering
-linkedin,Agentic AI Expert,AI Engineer,Senior+,Unknown,0.6659,0.0025,0.0018,0.3298,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Hybrid,0.9957,0.0019,0.0013,0.0011,GenAI / LLM apps
-linkedin,TypeScript Engineer,Other,Mid,Remote,0.996,0.0017,0.0012,0.001,GenAI / LLM apps
-linkedin,Machine Learning Engineer,ML Engineer,Senior+,Hybrid,0.835,0.0023,0.0016,0.1611,GenAI / LLM apps
-linkedin,BI Engineer,Data / BI Analyst,Senior+,On-site,0.1893,0.6637,0.1463,0.0007,Data engineering
-linkedin,ServiceNow CSM AI Expert,AI Engineer,Senior+,Remote,0.9757,0.0107,0.0076,0.006,GenAI / LLM apps
-linkedin,AI Data Governance Engineer,AI Engineer,Senior+,Unknown,0.396,0.6017,0.0013,0.001,Data engineering
-linkedin,Integrations Engineer,Other,Senior+,Hybrid,0.257,0.7406,0.0013,0.0011,Data engineering
-linkedin,Software Engineer,Other,,Remote,0.995,0.0022,0.0016,0.0012,GenAI / LLM apps
-linkedin,Machine Learning Engineer,ML Engineer,,Remote,0.529,0.0023,0.0016,0.4671,GenAI / LLM apps
-linkedin,AI Research and Development Engineer,AI Engineer,Entry,On-site,0.9965,0.0015,0.0011,0.0009,GenAI / LLM apps
-linkedin,Automation Consultant,Other,Mid,Unknown,0.6965,0.0014,0.3013,0.0008,GenAI / LLM apps
-linkedin,Analytics Engineer,Data Engineer,Senior+,Unknown,0.0055,0.9909,0.002,0.0016,Data engineering
-linkedin,Agentic AI Engineer,AI Engineer,,Unknown,0.8632,0.0014,0.001,0.1344,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.8952,0.103,0.001,0.0008,GenAI / LLM apps
-linkedin,Staff Software Engineer,Other,Senior+,Hybrid,0.8573,0.1406,0.0012,0.001,GenAI / LLM apps
-linkedin,Automation Technician,Other,Mid,On-site,0.0064,0.1776,0.6395,0.1764,BI & reporting
-linkedin,Data Engineer,Data Engineer,Senior+,Hybrid,0.0055,0.9909,0.002,0.0016,Data engineering
-linkedin,Generative AI Engineer,AI Engineer,Senior+,Unknown,0.7063,0.0011,0.0217,0.2709,GenAI / LLM apps
-linkedin,Scientific Computing Expert,Other,Senior+,Remote,0.2187,0.0069,0.005,0.7694,ML / DL / CV
-linkedin,Research Engineer,Other,Senior+,Remote,0.6811,0.0038,0.313,0.0021,GenAI / LLM apps
-linkedin,Software Engineer,Other,Senior+,On-site,0.1903,0.8066,0.0017,0.0013,Data engineering
-linkedin,AI Plugins Engineer,AI Engineer,Senior+,Hybrid,0.954,0.0029,0.0415,0.0016,GenAI / LLM apps
-linkedin,AI Engineer Lead,AI Engineer,Senior+,Unknown,0.9028,0.0962,0.0005,0.0004,GenAI / LLM apps
-linkedin,Biomedical Engineer,Other,,Remote,0.4942,0.0042,0.0031,0.4985,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,On-site,0.0033,0.0019,0.0014,0.9934,ML / DL / CV
-linkedin,MLOps Engineer,Other,Entry,Unknown,0.6429,0.0024,0.0017,0.3531,GenAI / LLM apps
-linkedin,Voice AI Engineer,AI Engineer,Senior+,On-site,0.3057,0.0016,0.0011,0.6915,ML / DL / CV
-linkedin,Forward Deployed Engineer,Other,Mid,Unknown,0.9968,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0025,0.996,0.0008,0.0006,Data engineering
-linkedin,Software Engineer,Other,,Remote,0.9929,0.0031,0.0022,0.0018,GenAI / LLM apps
-linkedin,Speech AI Engineer,AI Engineer,Mid,On-site,0.3712,0.0014,0.001,0.6264,ML / DL / CV
-linkedin,Machine Learning Scientist,ML Engineer,Senior+,Unknown,0.2871,0.0016,0.0012,0.7101,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.0022,0.0011,0.0008,0.9959,ML / DL / CV
-linkedin,Applied AI Engineer,AI Engineer,Senior+,Unknown,0.7664,0.2315,0.0012,0.0009,GenAI / LLM apps
-linkedin,Software Engineer,Other,Senior+,Hybrid,0.9487,0.0026,0.0472,0.0015,GenAI / LLM apps
-linkedin,AI Software Engineer,AI Engineer,Senior+,Remote,0.789,0.0021,0.2077,0.0012,GenAI / LLM apps
-linkedin,Process Transformation Engineer,Other,Senior+,On-site,0.0027,0.4877,0.5089,0.0007,BI & reporting
-linkedin,AI Coding Tools Expert,AI Engineer,,Remote,0.9945,0.0024,0.0017,0.0014,GenAI / LLM apps
-linkedin,Research Engineer,Other,Senior+,Remote,0.7375,0.0029,0.0021,0.2574,GenAI / LLM apps
-linkedin,AI Engineer - Autonomous Driving Perception,AI Engineer,Senior+,Unknown,0.0043,0.0025,0.0018,0.9914,ML / DL / CV
-linkedin,AI Research Engineer,AI Engineer,Senior+,Unknown,0.6563,0.0014,0.001,0.3413,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9976,0.0011,0.0007,0.0006,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,,Unknown,0.0046,0.0027,0.002,0.9907,ML / DL / CV
-linkedin,R Engineer,Other,Mid,Remote,0.85,0.0016,0.1474,0.001,GenAI / LLM apps
-linkedin,AI Engineer / AI Researcher,AI Engineer,Senior+,Hybrid,0.8515,0.0014,0.001,0.146,GenAI / LLM apps
-linkedin,Computer Vision Engineer,ML Engineer,Senior+,On-site,0.0022,0.0012,0.0008,0.9958,ML / DL / CV
-linkedin,Software Engineer,Other,Mid,Remote,0.6596,0.3377,0.0015,0.0012,GenAI / LLM apps
-linkedin,AI Workflow Intern,AI Engineer,Entry,Hybrid,0.5536,0.0074,0.4348,0.0042,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Hybrid,0.6837,0.0015,0.001,0.3138,GenAI / LLM apps
-linkedin,Forward Deployed Engineer,Other,Senior+,Hybrid,0.84,0.0029,0.1555,0.0016,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,Remote,0.6305,0.0178,0.0016,0.35,GenAI / LLM apps
-linkedin,Artificial Intelligence Engineer,AI Engineer,Senior+,Unknown,0.003,0.0016,0.0011,0.9944,ML / DL / CV
-linkedin,Research Scientist,Other,Senior+,Hybrid,0.3183,0.0011,0.0008,0.6799,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.2845,0.001,0.0007,0.7138,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.0022,0.0011,0.0008,0.9959,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Mid,On-site,0.9951,0.0022,0.0015,0.0012,GenAI / LLM apps
-linkedin,Software Engineer,Other,,Remote,0.9967,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,CAD Engineer,Other,Senior+,Remote,0.7138,0.0069,0.005,0.2743,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.996,0.0017,0.0013,0.001,GenAI / LLM apps
-linkedin,Data Scientist,Data Scientist,Senior+,On-site,0.4358,0.0018,0.0753,0.4871,ML / DL / CV
-linkedin,AI Enablement Engineer,AI Engineer,Senior+,Unknown,0.9576,0.0019,0.0393,0.0011,GenAI / LLM apps
-linkedin,GPU Programming Software Engineer,Other,Senior+,Remote,0.0116,0.006,0.0043,0.9781,ML / DL / CV
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.8263,0.0013,0.1717,0.0007,GenAI / LLM apps
-linkedin,AI Tech Lead,AI Engineer,Senior+,Unknown,0.8723,0.1262,0.0008,0.0007,GenAI / LLM apps
-linkedin,Data Engineer,Data Engineer,Senior+,Hybrid,0.4836,0.4367,0.0018,0.0779,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9976,0.0011,0.0008,0.0006,GenAI / LLM apps
-linkedin,Mechanical Engineer,Other,Senior+,Remote,0.9924,0.0033,0.0024,0.0019,GenAI / LLM apps
-linkedin,AI Tech Lead,AI Engineer,Senior+,On-site,0.7348,0.2631,0.0012,0.0009,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Mid,On-site,0.5449,0.4534,0.0009,0.0007,GenAI / LLM apps
-linkedin,Forward Deploy Engineer,Other,Senior+,Unknown,0.9956,0.0019,0.0014,0.0011,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.3874,0.0012,0.0009,0.6105,ML / DL / CV
-linkedin,AI Scenario Creator,AI Engineer,,Unknown,0.1828,0.006,0.8077,0.0035,BI & reporting
-linkedin,Algorithm Research Engineer,Other,Entry,Unknown,0.0113,0.0063,0.0046,0.9779,ML / DL / CV
-linkedin,Computer Vision Engineer,ML Engineer,Senior+,On-site,0.5423,0.0019,0.0013,0.4544,GenAI / LLM apps
-linkedin,Forward Deployed Engineer,Other,Entry,Remote,0.0098,0.9842,0.0034,0.0027,Data engineering
-linkedin,Java Engineer,Other,Senior+,Remote,0.9962,0.0016,0.0012,0.0009,GenAI / LLM apps
-linkedin,Data Engineer,Data Engineer,Entry,On-site,0.0035,0.9944,0.0012,0.0009,Data engineering
-linkedin,iOS Engineer,Other,Mid,Remote,0.9958,0.0018,0.0013,0.0011,GenAI / LLM apps
-linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0018,0.9969,0.0008,0.0006,Data engineering
-linkedin,Business Intelligence Engineer,Data / BI Analyst,Entry,Hybrid,0.004,0.6738,0.3212,0.001,Data engineering
-linkedin,Data Engineer,Data Engineer,Entry,Unknown,0.399,0.5962,0.0027,0.0021,Data engineering
-linkedin,Data Engineer,Data Engineer,Mid,Unknown,0.3355,0.6622,0.0013,0.001,Data engineering
-linkedin,AI Coach,AI Engineer,Senior+,Hybrid,0.8762,0.0013,0.1217,0.0007,GenAI / LLM apps
-linkedin,Agentic Systems Engineer,AI Engineer,Senior+,Unknown,0.9968,0.0014,0.001,0.0008,GenAI / LLM apps
-linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0054,0.9907,0.0022,0.0017,Data engineering
-linkedin,AI Application Engineer,AI Engineer,Mid,On-site,0.7834,0.2146,0.0011,0.0009,GenAI / LLM apps
-linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9975,0.0011,0.0008,0.0006,GenAI / LLM apps
-linkedin,MLOps Engineer,Other,Senior+,On-site,0.004,0.245,0.0014,0.7495,ML / DL / CV
-linkedin,Audio Engineer,Other,,Remote,0.2819,0.0024,0.4825,0.2332,BI & reporting
-linkedin,AI Engineer Lead,AI Engineer,Senior+,On-site,0.5551,0.002,0.0014,0.4415,GenAI / LLM apps
-linkedin,Project Lead – Software Engineering,Other,Senior+,Remote,0.7291,0.0246,0.245,0.0013,GenAI / LLM apps
-linkedin,Edge AI Application Engineer,AI Engineer,Mid,Unknown,0.0136,0.0036,0.0026,0.9801,ML / DL / CV
-linkedin,EV Station Technician,Other,Senior+,Hybrid,0.7503,0.0018,0.152,0.096,GenAI / LLM apps
-topcv,Data Governance Specialist,Other,Senior+,On-site,0.0029,0.4682,0.528,0.0009,BI & reporting
-topcv,Marketing Data Analyst,Data / BI Analyst,Mid,On-site,0.0066,0.0038,0.9875,0.0021,BI & reporting
-linkedin,Data Engineer,Data Engineer,Mid,Unknown,0.0064,0.9886,0.0028,0.0022,Data engineering
-linkedin,Data Engineer Manager,Data Engineer,Senior+,Unknown,0.0047,0.9921,0.0018,0.0014,Data engineering
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0079,0.9876,0.0025,0.002,Data engineering
-topcv,Data Engineer,Data Engineer,Mid,On-site,0.0045,0.575,0.3136,0.1068,Data engineering
-linkedin,Data Platform Engineer,Data Engineer,Senior+,Unknown,0.0026,0.9956,0.001,0.0008,Data engineering
-topcv,AI Enablement Associate,AI Engineer,Entry,On-site,0.3896,0.2597,0.1948,0.1558,GenAI / LLM apps
-topcv,Data Labeling Specialist,Other,Entry,On-site,0.0152,0.0092,0.2293,0.7463,ML / DL / CV
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.7111,0.2861,0.0016,0.0013,GenAI / LLM apps
-linkedin,CFD Engineer,Other,Senior+,Remote,0.7616,0.0564,0.0048,0.1771,GenAI / LLM apps
-topcv,Data Analytics Executive,Data / BI Analyst,Mid,On-site,0.0033,0.0018,0.9939,0.001,BI & reporting
-topcv,BI Analyst,Data / BI Analyst,Mid,On-site,0.0022,0.2544,0.7427,0.0007,BI & reporting
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.0029,0.0015,0.0681,0.9275,ML / DL / CV
-topcv,Financial Data Analyst,Data / BI Analyst,Mid,On-site,0.0034,0.0795,0.9162,0.0009,BI & reporting
-topcv,Data Operations,Other,Mid,On-site,0.0027,0.4247,0.5717,0.0009,BI & reporting
-topcv,AI & Operations Systems Engineer,AI Engineer,Entry,On-site,0.4065,0.0019,0.5905,0.0011,BI & reporting
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0048,0.9925,0.0015,0.0012,Data engineering
-topcv,AI Agent & Automation Workflow Engineer,AI Engineer,Senior+,On-site,0.4798,0.2019,0.1762,0.1421,GenAI / LLM apps
-topcv,Data Architect,Data Engineer,Senior+,On-site,0.0033,0.9944,0.0013,0.001,Data engineering
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.8055,0.0022,0.0016,0.1907,GenAI / LLM apps
-topcv,Data Scientist,Data Scientist,Senior+,On-site,0.0988,0.056,0.0933,0.7519,ML / DL / CV
-topcv,Data Scientist,Data Scientist,Entry,On-site,0.0963,0.0014,0.4407,0.4616,ML / DL / CV
-topcv,IT AI & Automation Engineer,AI Engineer,Entry,On-site,0.3127,0.0038,0.6814,0.0021,BI & reporting
-topcv,Reverse Engineer,Other,Entry,On-site,0.0079,0.5196,0.4706,0.0019,Data engineering
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.9636,0.002,0.0333,0.0011,GenAI / LLM apps
-topcv,AI Application Engineer,AI Engineer,Mid,On-site,0.1848,0.1957,0.4871,0.1325,BI & reporting
-topcv,AI Tools Developer,AI Engineer,Entry,On-site,0.4455,0.0024,0.5507,0.0014,BI & reporting
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.0048,0.0026,0.0018,0.9908,ML / DL / CV
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.6116,0.0034,0.383,0.0019,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.9911,0.0039,0.0028,0.0022,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Mid,Unknown,0.9609,0.0015,0.0367,0.0009,GenAI / LLM apps
-topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.005,0.0031,0.9901,0.0018,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0045,0.1952,0.799,0.0013,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0029,0.0015,0.9948,0.0008,BI & reporting
-topcv,Workforce Business Intelligence Analyst,Data / BI Analyst,Senior+,On-site,0.0033,0.002,0.9936,0.0011,BI & reporting
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.6937,0.003,0.0022,0.3011,GenAI / LLM apps
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0037,0.0021,0.9931,0.0011,BI & reporting
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.995,0.0022,0.0016,0.0012,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.6048,0.3876,0.0043,0.0033,GenAI / LLM apps
-topcv,Data Engineer,Data Engineer,Entry,On-site,0.0068,0.5417,0.4494,0.0021,Data engineering
-topcv,IT AI Specialist,AI Engineer,Entry,On-site,0.6539,0.0027,0.3419,0.0015,GenAI / LLM apps
-topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.028,0.0019,0.969,0.0011,BI & reporting
-topcv,Data Engineer,Data Engineer,Mid,On-site,0.0063,0.99,0.0021,0.0016,Data engineering
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.0039,0.002,0.0014,0.9927,ML / DL / CV
-topcv,Data Platform Administrator,Data Engineer,Mid,On-site,0.0046,0.4769,0.5169,0.0016,BI & reporting
-topcv,AI Developer,AI Engineer,Mid,On-site,0.8902,0.1079,0.0011,0.0008,GenAI / LLM apps
-topcv,LLMOps Engineer,AI Engineer,Mid,On-site,0.5557,0.0061,0.0043,0.4339,GenAI / LLM apps
-topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0051,0.5005,0.4928,0.0017,Data engineering
-topcv,Operations & Financial Data Analyst,Data / BI Analyst,Senior+,Hybrid,0.1013,0.0028,0.8943,0.0016,BI & reporting
-topcv,Robot Operations Intern,Other,Entry,On-site,0.0059,0.0031,0.9893,0.0018,BI & reporting
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0037,0.9459,0.0494,0.0011,Data engineering
-topcv,Data Annotator,Other,Entry,On-site,0.0087,0.0049,0.776,0.2104,BI & reporting
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0049,0.901,0.0724,0.0217,Data engineering
-topcv,Audit Data Analytics Specialist,Data / BI Analyst,Mid,On-site,0.0033,0.3709,0.6249,0.0009,BI & reporting
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.4699,0.0015,0.0011,0.5275,ML / DL / CV
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.3058,0.0024,0.1179,0.5739,ML / DL / CV
-topcv,AI Specialist,AI Engineer,Mid,On-site,0.9002,0.0016,0.0972,0.0009,GenAI / LLM apps
-topcv,Data Analyst / Data Scientist,Data Scientist,Senior+,On-site,0.1033,0.002,0.6547,0.2401,BI & reporting
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.5509,0.0024,0.0017,0.4451,GenAI / LLM apps
-topcv,Data Integration Engineer,Other,Senior+,On-site,0.0064,0.9895,0.0023,0.0018,Data engineering
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.019,0.273,0.7067,0.0013,BI & reporting
-topcv,Data Analyst Team Lead,Data / BI Analyst,Senior+,On-site,0.0059,0.0038,0.9882,0.0021,BI & reporting
-topcv,Solution Architect,Other,Senior+,On-site,0.103,0.8411,0.001,0.055,Data engineering
-topcv,Data Annotation Team Lead,Other,Senior+,On-site,0.0102,0.0045,0.9827,0.0026,BI & reporting
-topcv,Data Scientist,Data Scientist,Senior+,On-site,0.0028,0.0016,0.3334,0.6621,ML / DL / CV
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.5464,0.45,0.002,0.0016,GenAI / LLM apps
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0854,0.9108,0.0021,0.0017,Data engineering
-topcv,AI Expert,AI Engineer,Senior+,On-site,0.3045,0.0026,0.4957,0.1972,BI & reporting
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0054,0.991,0.0021,0.0016,Data engineering
-topcv,AI Leader,AI Engineer,Senior+,On-site,0.9972,0.0012,0.0009,0.0007,GenAI / LLM apps
-topcv,Machine Learning Engineering Manager,ML Engineer,Senior+,On-site,0.0031,0.0018,0.0013,0.9938,ML / DL / CV
-topcv,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.0035,0.002,0.0014,0.9932,ML / DL / CV
-topcv,Data Engineer Lead,Data Engineer,Senior+,On-site,0.0047,0.7319,0.262,0.0013,Data engineering
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0044,0.8711,0.0017,0.1228,Data engineering
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0049,0.6166,0.3768,0.0017,Data engineering
-topcv,Data Engineer,Data Engineer,Mid,On-site,0.0047,0.8085,0.1852,0.0016,Data engineering
-topcv,Business Model Validation Analyst,Data / BI Analyst,Senior+,On-site,0.0064,0.0029,0.8116,0.1791,BI & reporting
-topcv,AI Scientist,AI Engineer,Senior+,On-site,0.9934,0.0029,0.0021,0.0016,GenAI / LLM apps
-topcv,Automation Engineer - Machine Vision Programming,Other,Entry,On-site,0.1338,0.0897,0.0654,0.7111,ML / DL / CV
-topcv,Data Staff,Other,Entry,On-site,0.0061,0.004,0.9875,0.0023,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0049,0.6242,0.352,0.0188,Data engineering
-topcv,Data Labeling Specialist,Other,Entry,On-site,0.0054,0.0025,0.9906,0.0014,BI & reporting
-topcv,AI Developer,AI Engineer,Mid,On-site,0.9948,0.0023,0.0016,0.0013,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.2003,0.0018,0.0854,0.7125,ML / DL / CV
-topcv,Data Governance Expert,Other,Senior+,On-site,0.006,0.721,0.2709,0.0021,Data engineering
-topcv,Data Analyst Team Lead,Data / BI Analyst,Senior+,On-site,0.0025,0.1387,0.8582,0.0007,BI & reporting
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.3564,0.1239,0.1124,0.4073,ML / DL / CV
-topcv,Data & AI Team Lead,AI Engineer,Senior+,On-site,0.0316,0.3841,0.5826,0.0018,BI & reporting
-topcv,Business Intelligence Lead,Data / BI Analyst,Senior+,On-site,0.0109,0.4874,0.4991,0.0027,BI & reporting
-topcv,Head of AI,AI Engineer,Senior+,On-site,0.3635,0.0067,0.6261,0.0037,BI & reporting
-topcv,Head of Data,Other,Senior+,On-site,0.0046,0.3263,0.6677,0.0014,BI & reporting
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.9957,0.0019,0.0013,0.0011,GenAI / LLM apps
-topcv,Data Team Leader,Other,Senior+,On-site,0.0031,0.995,0.0011,0.0009,Data engineering
-topcv,Python Automation Engineer,Other,Entry,On-site,0.0135,0.0046,0.9794,0.0025,BI & reporting
-topcv,Head of AI,AI Engineer,Senior+,On-site,0.7653,0.0022,0.2313,0.0012,GenAI / LLM apps
-topcv,BI Architect,Data / BI Analyst,Senior+,On-site,0.0062,0.708,0.2845,0.0012,Data engineering
-topcv,AI Agent Engineer,AI Engineer,Entry,On-site,0.9968,0.0014,0.001,0.0008,GenAI / LLM apps
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0029,0.9948,0.0013,0.001,Data engineering
-topcv,IT Intern,Other,Entry,On-site,0.2447,0.0117,0.7371,0.0065,BI & reporting
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0043,0.9928,0.0016,0.0013,Data engineering
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0029,0.0018,0.9942,0.001,BI & reporting
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.7474,0.0015,0.0011,0.25,GenAI / LLM apps
-topcv,Edge AI Engineer,AI Engineer,Entry,On-site,0.078,0.0021,0.0015,0.9184,ML / DL / CV
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.075,0.1146,0.8093,0.001,BI & reporting
-topcv,Applied AI Engineer,AI Engineer,Entry,On-site,0.7239,0.0868,0.0571,0.1322,GenAI / LLM apps
-topcv,Artificial Intelligence Engineer,AI Engineer,Senior+,On-site,0.6561,0.0022,0.3405,0.0012,GenAI / LLM apps
-topcv,Data Engineer,Data Engineer,Entry,On-site,0.0059,0.9894,0.0026,0.0021,Data engineering
-topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0107,0.0406,0.946,0.0027,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0052,0.0027,0.9905,0.0016,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0154,0.5154,0.4684,0.0009,Data engineering
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.2321,0.0019,0.7152,0.0508,BI & reporting
-topcv,Data Business Analyst,Data / BI Analyst,Mid,On-site,0.0036,0.0015,0.994,0.0009,BI & reporting
-topcv,AI Business Analyst,Data / BI Analyst,Entry,On-site,0.007,0.0037,0.9871,0.0021,BI & reporting
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.0046,0.0026,0.0019,0.9909,ML / DL / CV
-topcv,Retail Data Analyst,Data / BI Analyst,Entry,On-site,0.0051,0.0028,0.9905,0.0016,BI & reporting
-topcv,Chief Technology Officer,Other,Senior+,On-site,0.0035,0.8995,0.0959,0.0011,Data engineering
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.993,0.0031,0.0022,0.0017,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.0055,0.003,0.0022,0.9893,ML / DL / CV
-topcv,Data Engineer,Data Engineer,Mid,On-site,0.0036,0.9936,0.0015,0.0012,Data engineering
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0041,0.0731,0.9215,0.0013,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0031,0.0017,0.9942,0.001,BI & reporting
-topcv,Robot Operations & Data Quality Control,Other,Entry,On-site,0.0052,0.0028,0.9904,0.0016,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0041,0.0021,0.9927,0.0011,BI & reporting
-topcv,AI Engineer Team Leader,AI Engineer,Senior+,On-site,0.4691,0.0018,0.3398,0.1893,GenAI / LLM apps
-topcv,Business Intelligence Analyst,Data / BI Analyst,Mid,On-site,0.009,0.0058,0.9819,0.0033,BI & reporting
-topcv,Solution Engineer,Other,Senior+,On-site,0.9963,0.0016,0.0012,0.0009,GenAI / LLM apps
-topcv,AI Software Engineer,AI Engineer,Senior+,On-site,0.9932,0.003,0.0021,0.0017,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.3896,0.2597,0.1948,0.1558,GenAI / LLM apps
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.0658,0.0034,0.0025,0.9284,ML / DL / CV
-topcv,AI Agent Engineer,AI Engineer,Entry,Hybrid,0.6898,0.003,0.3054,0.0017,GenAI / LLM apps
-topcv,AI Developer,AI Engineer,Mid,On-site,0.4388,0.0047,0.0034,0.5532,ML / DL / CV
-topcv,AI Engineer,AI Engineer,Senior+,On-site,0.1153,0.0022,0.0016,0.8809,ML / DL / CV
-topcv,Digital Transformation & AI Manager,AI Engineer,Senior+,On-site,0.123,0.5979,0.2744,0.0048,Data engineering
-topcv,Agentic Engineer,AI Engineer,Senior+,On-site,0.9913,0.0038,0.0027,0.0022,GenAI / LLM apps
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0032,0.1769,0.8189,0.001,BI & reporting
-topcv,Data Team Lead,Other,Senior+,On-site,0.0034,0.002,0.9934,0.0012,BI & reporting
-topcv,AI Expert,AI Engineer,Senior+,On-site,0.4616,0.0029,0.3711,0.1644,GenAI / LLM apps
-topcv,Data Engineer,Data Engineer,Entry,On-site,0.2264,0.2518,0.216,0.3058,ML / DL / CV
-topcv,Data Engineer,Data Engineer,Entry,On-site,0.0163,0.8016,0.178,0.0041,Data engineering
-topcv,Software Engineer (AI/Blockchain),AI Engineer,Senior+,On-site,0.8481,0.1489,0.0017,0.0013,GenAI / LLM apps
-topcv,BI Developer,Data / BI Analyst,Senior+,On-site,0.0034,0.5192,0.4762,0.0012,Data engineering
-topcv,Data Labelling Lead,Other,Senior+,On-site,0.0051,0.0028,0.7672,0.2249,BI & reporting
-topcv,CDP Operations Specialist,Other,Mid,On-site,0.0036,0.0019,0.9934,0.0011,BI & reporting
-topcv,AI Engineer,AI Engineer,Mid,On-site,0.5723,0.0019,0.1767,0.2491,GenAI / LLM apps
-topcv,AI Agent Developer,AI Engineer,Entry,On-site,0.4167,0.0017,0.5806,0.001,BI & reporting
-topcv,AI Tech Lead,AI Engineer,Senior+,On-site,0.6067,0.0019,0.0014,0.3901,GenAI / LLM apps
-topcv,Data Labeling Specialist,Other,Entry,On-site,0.0056,0.0034,0.7924,0.1986,BI & reporting
-topcv,Technical Lead,Other,Senior+,On-site,0.2452,0.3318,0.4217,0.0014,BI & reporting
-topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0069,0.9896,0.0019,0.0015,Data engineering
-topcv,AI Enablement Designer,AI Engineer,Senior+,On-site,0.6674,0.003,0.3279,0.0017,GenAI / LLM apps
-topcv,Image Data Processing Staff,Other,Entry,On-site,0.0064,0.0041,0.8014,0.1881,BI & reporting
-topcv,GIS Engineer,Other,Entry,On-site,0.0058,0.0031,0.8124,0.1788,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0067,0.1307,0.861,0.0016,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0025,0.0015,0.9952,0.0008,BI & reporting
-topcv,Data Labeling Specialist,Other,Entry,On-site,0.0102,0.0056,0.981,0.0032,BI & reporting
-topcv,Data Analyst,Data / BI Analyst,Senior+,Hybrid,0.0067,0.0038,0.9873,0.0022,BI & reporting
-topcv,Data Science Intern,Data Scientist,Entry,On-site,0.0039,0.0022,0.0016,0.9923,ML / DL / CV
-topcv,GIS Analyst,Data / BI Analyst,Entry,On-site,0.012,0.0052,0.9798,0.003,BI & reporting
-topcv,AI Developer,AI Engineer,Mid,On-site,0.5973,0.4006,0.0012,0.0009,GenAI / LLM apps
-topcv,AI Intern,AI Engineer,Entry,On-site,0.3669,0.002,0.63,0.0011,BI & reporting
-topcv,Data Engineering Leader,Data Engineer,Senior+,On-site,0.0027,0.9952,0.0012,0.0009,Data engineering
-topcv,Data Administrator,Other,Entry,On-site,0.0026,0.0311,0.9654,0.0009,BI & reporting
-topcv,Data Governance Specialist,Other,Senior+,Unknown,0.3896,0.2597,0.1948,0.1558,GenAI / LLM apps
-topcv,Big Data Engineer,Data Engineer,Entry,On-site,0.003,0.9105,0.0013,0.0851,Data engineering
-topcv,AI Engineer,AI Engineer,Entry,On-site,0.7079,0.06,0.2309,0.0013,GenAI / LLM apps
-topcv,AI Engineering Intern,AI Engineer,Entry,On-site,0.5302,0.4624,0.0041,0.0033,GenAI / LLM apps
-topcv,Data Labeling Specialist,Other,Entry,On-site,0.0089,0.0055,0.6297,0.356,BI & reporting
-topcv,AI Solutions Manager,AI Engineer,Senior+,On-site,0.8188,0.177,0.0024,0.0018,GenAI / LLM apps
-topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0041,0.0026,0.9918,0.0015,BI & reporting
-topcv,Data Analyst Team Lead,Data / BI Analyst,Senior+,On-site,0.0063,0.0834,0.9081,0.0022,BI & reporting
-topcv,AI Application Specialist,AI Engineer,Entry,On-site,0.188,0.0047,0.8046,0.0027,BI & reporting
-topcv,AI Engineer Team Lead,AI Engineer,Senior+,On-site,0.7131,0.0014,0.2847,0.0008,GenAI / LLM apps
-topcv,Computer Vision Engineer,ML Engineer,Entry,On-site,0.0045,0.0027,0.002,0.9909,ML / DL / CV
-topcv,AI Data Labeling Specialist,AI Engineer,Entry,On-site,0.0086,0.0054,0.7883,0.1976,BI & reporting
-topcv,Data Platform Engineer,Data Engineer,Entry,On-site,0.036,0.9607,0.0018,0.0015,Data engineering
-topcv,Data Labeling Specialist,Other,Entry,On-site,0.0044,0.0025,0.9916,0.0014,BI & reporting
-topcv,AI Specialist,AI Engineer,Senior+,On-site,0.0113,0.9811,0.0042,0.0033,Data engineering
-topcv,Image Data Labeling Specialist,Other,Entry,On-site,0.0111,0.0069,0.5145,0.4675,BI & reporting
-topcv,Business Data Analyst,Data / BI Analyst,Mid,On-site,0.0033,0.1404,0.8553,0.001,BI & reporting
-topcv,Database Administrator,Other,Mid,On-site,0.0032,0.9944,0.0013,0.001,Data engineering
-topcv,AI/LLM Developer,AI Engineer,Entry,On-site,0.8102,0.0015,0.0011,0.1873,GenAI / LLM apps
-topcv,AI Lead,AI Engineer,Senior+,On-site,0.9922,0.0034,0.0025,0.0019,GenAI / LLM apps
-topcv,Data Scientist,Data Scientist,Senior+,On-site,0.0036,0.0913,0.4285,0.4765,ML / DL / CV
-topcv,AI Research & Application Intern,AI Engineer,Entry,On-site,0.0393,0.004,0.9543,0.0023,BI & reporting
-topcv,Business Intelligence Supervisor,Data / BI Analyst,Mid,On-site,0.0051,0.2291,0.7641,0.0017,BI & reporting
-topcv,Quantitative Researcher,Other,Entry,On-site,0.0045,0.0025,0.2361,0.7569,ML / DL / CV
-topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0031,0.0019,0.9939,0.0011,BI & reporting
-topdev,Data Services Consultant,Other,Senior+,Unknown,0.0024,0.9959,0.001,0.0008,Data engineering
-topdev,AI Developer,AI Engineer,Mid,Unknown,0.9961,0.0017,0.0012,0.001,GenAI / LLM apps
-topdev,AI Engineer,AI Engineer,Mid,On-site,0.9955,0.002,0.0014,0.0011,GenAI / LLM apps
-topdev,Data Engineer,Data Engineer,Mid,On-site,0.0035,0.7248,0.0012,0.2706,Data engineering
-topdev,Data Labeling Specialist,Other,Entry,On-site,0.0146,0.0089,0.4807,0.4958,ML / DL / CV
-topdev,Automation & AI Systems Engineer,AI Engineer,Senior+,Unknown,0.8667,0.1316,0.001,0.0007,GenAI / LLM apps
-topdev,Data Engineer,Data Engineer,Mid,On-site,0.005,0.991,0.0022,0.0018,Data engineering
-topdev,AI Software Engineer,AI Engineer,Senior+,Unknown,0.9441,0.0543,0.0009,0.0007,GenAI / LLM apps
-topdev,Data Engineer,Data Engineer,Mid,On-site,0.0025,0.9954,0.0012,0.0009,Data engineering
-topdev,Data Engineer,Data Engineer,Mid,Remote,0.0059,0.9901,0.0022,0.0017,Data engineering
-topdev,Data Services Specialist,Other,Entry,Unknown,0.0022,0.8549,0.1421,0.0007,Data engineering
-topdev,AI Application Senior Specialist,AI Engineer,Senior+,Unknown,0.0052,0.4055,0.2273,0.3621,Data engineering
-topdev,Data Analyst & Fraud Detection Model Developer,Data / BI Analyst,Senior+,Unknown,0.0054,0.0034,0.4731,0.5181,ML / DL / CV
-topdev,Data Quality Management Specialist,Other,Entry,Unknown,0.0054,0.8398,0.1529,0.0019,Data engineering
-topdev,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0035,0.002,0.9934,0.0012,BI & reporting
-topdev,Data Engineer,Data Engineer,Mid,Unknown,0.005,0.1167,0.8767,0.0017,BI & reporting
-topdev,AI Enablement Engineer,AI Engineer,Mid,Unknown,0.7385,0.0513,0.2097,0.0006,GenAI / LLM apps
-topdev,Data Engineer,Data Engineer,Mid,On-site,0.0028,0.9513,0.001,0.0449,Data engineering
-topdev,Customer Data Analyst,Data / BI Analyst,Mid,On-site,0.0048,0.0028,0.9908,0.0016,BI & reporting
-topdev,Data Analytics Lecturer,Data / BI Analyst,,Unknown,0.0064,0.004,0.4354,0.5542,ML / DL / CV
-topdev,Business Intelligence & Analytics Specialist,Data / BI Analyst,Senior+,On-site,0.0026,0.0016,0.9949,0.0009,BI & reporting
-topdev,Data Analyst,Data / BI Analyst,Entry,Unknown,0.0037,0.0023,0.9926,0.0013,BI & reporting
-topdev,HRIS Administrator,Other,Senior+,Unknown,0.0039,0.0024,0.9923,0.0014,BI & reporting
-topdev,Data Processing Staff,Other,Entry,On-site,0.0088,0.0056,0.9824,0.0033,BI & reporting
-topdev,Warehouse Data Operations Analyst,Data / BI Analyst,Entry,On-site,0.0044,0.0029,0.9911,0.0016,BI & reporting
-topdev,Credit Risk Model Validation Specialist,Other,Senior+,On-site,0.1203,0.0017,0.877,0.0009,BI & reporting
-topdev,Business Solutions Development Specialist,Other,Senior+,On-site,0.0042,0.0025,0.9919,0.0014,BI & reporting
-topdev,Risk Model Developer,Other,Senior+,On-site,0.0052,0.0028,0.7787,0.2133,BI & reporting
-topdev,Portfolio Management Specialist (Collection),Other,Senior+,Unknown,0.002,0.0012,0.9961,0.0007,BI & reporting
-topdev,Labor Productivity Management Specialist,Other,Senior+,Unknown,0.0096,0.006,0.981,0.0034,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.9966,0.0015,0.0011,0.0008,GenAI / LLM apps
-vietnamworks,Data Warehouse Engineer,Other,Mid,Unknown,0.0044,0.9921,0.0019,0.0015,Data engineering
-vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.2539,0.0127,0.0009,0.7325,ML / DL / CV
-vietnamworks,AI Developer,AI Engineer,Mid,Unknown,0.2553,0.001,0.2292,0.5145,ML / DL / CV
-vietnamworks,Power BI Specialist,Data / BI Analyst,Senior+,Unknown,0.0028,0.7897,0.2068,0.0008,Data engineering
-vietnamworks,Data Scientist,Data Scientist,Senior+,Unknown,0.1885,0.0024,0.4881,0.321,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.0937,0.0022,0.0016,0.9026,ML / DL / CV
-vietnamworks,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.0034,0.002,0.0014,0.9933,ML / DL / CV
-vietnamworks,AI Scientist,AI Engineer,Senior+,Unknown,0.9933,0.0029,0.0021,0.0017,GenAI / LLM apps
-vietnamworks,Data Engineer,Data Engineer,Senior+,On-site,0.0042,0.9932,0.0014,0.0011,Data engineering
-vietnamworks,Digital Asset Manager,Other,Mid,Unknown,0.1006,0.3142,0.584,0.0012,BI & reporting
-vietnamworks,Machine Learning Engineering Manager,ML Engineer,Senior+,Unknown,0.0029,0.0016,0.0011,0.9944,ML / DL / CV
-vietnamworks,Data Governance Manager,Other,Senior+,Hybrid,0.0052,0.4242,0.5691,0.0015,BI & reporting
-vietnamworks,Data Governance Expert,Other,Senior+,Unknown,0.0042,0.5593,0.435,0.0015,Data engineering
-vietnamworks,Business Model Validation Analyst,Data / BI Analyst,Senior+,Unknown,0.007,0.0032,0.8222,0.1676,BI & reporting
-vietnamworks,Data Lake Manager,Other,Senior+,Unknown,0.0024,0.8808,0.0008,0.116,Data engineering
-vietnamworks,Data Science Expert,Data Scientist,Senior+,Unknown,0.0032,0.0016,0.8407,0.1545,BI & reporting
-vietnamworks,AI Expert,AI Engineer,Senior+,Unknown,0.361,0.0026,0.5179,0.1185,BI & reporting
-vietnamworks,Business Intelligence Engineer,Data / BI Analyst,Senior+,Unknown,0.003,0.0019,0.9941,0.001,BI & reporting
-vietnamworks,Data Technology Department Manager,Other,Senior+,On-site,0.0025,0.4223,0.5744,0.0008,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0044,0.5963,0.0621,0.3372,Data engineering
-vietnamworks,Conversion Rate Optimization Specialist,Other,Senior+,Unknown,0.3628,0.0022,0.6336,0.0013,BI & reporting
-vietnamworks,AI Expert,AI Engineer,Senior+,Unknown,0.4508,0.0029,0.3357,0.2106,GenAI / LLM apps
-vietnamworks,Data Modeler / Semantic Analyst,Data / BI Analyst,Senior+,Unknown,0.0022,0.7955,0.2016,0.0007,Data engineering
-vietnamworks,AI Software Engineer,AI Engineer,Senior+,Unknown,0.8594,0.0014,0.001,0.1383,GenAI / LLM apps
-vietnamworks,Senior Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0036,0.0022,0.9929,0.0013,BI & reporting
-vietnamworks,Master Data Management Specialist,Other,Senior+,Unknown,0.005,0.0033,0.9899,0.0018,BI & reporting
-vietnamworks,Data Scientist,Data Scientist,Mid,Unknown,0.0037,0.0024,0.6003,0.3936,BI & reporting
-vietnamworks,Machine Learning Operations Engineer,ML Engineer,Senior+,Unknown,0.0052,0.3059,0.3413,0.3476,ML / DL / CV
-vietnamworks,AI Research Team Lead,AI Engineer,Senior+,On-site,0.0399,0.0015,0.1254,0.8332,ML / DL / CV
-vietnamworks,Audit Data Analytics Specialist,Data / BI Analyst,Mid,On-site,0.002,0.3829,0.6145,0.0005,BI & reporting
-vietnamworks,Fraud System Analyst,Data / BI Analyst,Senior+,Unknown,0.0028,0.0014,0.995,0.0008,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.0423,0.0016,0.0012,0.9549,ML / DL / CV
-vietnamworks,AI Engineer,AI Engineer,Entry,On-site,0.1216,0.0019,0.0014,0.875,ML / DL / CV
-vietnamworks,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0022,0.0013,0.9958,0.0007,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.9036,0.0879,0.0048,0.0037,GenAI / LLM apps
-vietnamworks,HR System & Reporting Specialist,Data / BI Analyst,Mid,Unknown,0.0029,0.0015,0.9947,0.0008,BI & reporting
-vietnamworks,Business Data Analyst,Data / BI Analyst,Senior+,On-site,0.0045,0.0821,0.9121,0.0014,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0055,0.1027,0.89,0.0018,BI & reporting
-vietnamworks,Credit Risk Management Deputy Head,Other,Senior+,On-site,0.0035,0.0021,0.9932,0.0012,BI & reporting
-vietnamworks,Data Governance Specialist,Other,Mid,On-site,0.0027,0.6907,0.3058,0.0008,Data engineering
-vietnamworks,IT Specialist,Other,Mid,Unknown,0.1647,0.192,0.6426,0.0007,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0016,0.001,0.9969,0.0006,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0055,0.003,0.9899,0.0017,BI & reporting
-vietnamworks,Management Information Systems Specialist,Other,Senior+,Unknown,0.0028,0.0015,0.9949,0.0008,BI & reporting
-vietnamworks,Data Analyst Engineer,Data / BI Analyst,Mid,Unknown,0.0026,0.4206,0.4799,0.0968,BI & reporting
-vietnamworks,Research & Teaching Assistant,Other,Mid,On-site,0.0032,0.0018,0.6521,0.3429,BI & reporting
-vietnamworks,Research and Teaching Assistant in Business Analytics and Information Systems,Data / BI Analyst,Mid,On-site,0.0032,0.0014,0.8579,0.1374,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Mid,On-site,0.0066,0.739,0.2529,0.0015,Data engineering
-vietnamworks,Data Platform Engineer,Data Engineer,Senior+,Unknown,0.0033,0.9947,0.0011,0.0009,Data engineering
-vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0019,0.9967,0.0008,0.0006,Data engineering
-vietnamworks,Data Governance Specialist,Other,Senior+,Hybrid,0.0026,0.4476,0.549,0.0008,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0075,0.0041,0.9861,0.0023,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,On-site,0.0082,0.0054,0.9833,0.0031,BI & reporting
-vietnamworks,Database Administration Supervisor,Other,Mid,Unknown,0.0032,0.9946,0.0013,0.001,Data engineering
-vietnamworks,RPA Developer,Other,Mid,Unknown,0.0095,0.0036,0.9848,0.0021,BI & reporting
-vietnamworks,AI Developer,AI Engineer,Senior+,Unknown,0.711,0.2871,0.0011,0.0008,GenAI / LLM apps
-vietnamworks,Head of Data Engineering,Data Engineer,Senior+,Unknown,0.0023,0.6417,0.3552,0.0008,Data engineering
-vietnamworks,Quantum Algorithm Engineer,Other,Mid,Unknown,0.0153,0.0089,0.0066,0.9693,ML / DL / CV
-vietnamworks,IT Engineer,Other,Mid,On-site,0.3205,0.3085,0.1244,0.2466,GenAI / LLM apps
-vietnamworks,Data & Analytics Presales,Data / BI Analyst,Senior+,Unknown,0.2176,0.606,0.175,0.0014,Data engineering
-vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0027,0.9954,0.0011,0.0008,Data engineering
-vietnamworks,Head of Data Science,Data Scientist,Senior+,Unknown,0.0019,0.0011,0.86,0.137,BI & reporting
-vietnamworks,Solution Architect,Other,Senior+,Unknown,0.1947,0.8008,0.0025,0.002,Data engineering
-vietnamworks,Solution Architect,Other,Senior+,Unknown,0.5182,0.4804,0.0008,0.0006,GenAI / LLM apps
-vietnamworks,Head of Insights and Analytics,Data / BI Analyst,Senior+,Hybrid,0.224,0.205,0.5705,0.0006,BI & reporting
-vietnamworks,Forward Deployed Engineer,Other,Mid,Unknown,0.6743,0.1539,0.1712,0.0006,GenAI / LLM apps
-vietnamworks,Data Scientist,Data Scientist,Mid,Unknown,0.0046,0.0026,0.2697,0.7231,ML / DL / CV
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0039,0.0026,0.9921,0.0015,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0049,0.0029,0.9904,0.0017,BI & reporting
-vietnamworks,Business Customer Data Analyst,Data / BI Analyst,Entry,Unknown,0.0068,0.004,0.9869,0.0023,BI & reporting
-vietnamworks,Insurance Data Analyst,Data / BI Analyst,Senior+,Unknown,0.002,0.0011,0.9963,0.0006,BI & reporting
-vietnamworks,LLMOps Engineer,AI Engineer,Senior+,On-site,0.3845,0.0017,0.0012,0.6126,ML / DL / CV
-vietnamworks,AI Operations Specialist,AI Engineer,Mid,Unknown,0.8735,0.051,0.0735,0.002,GenAI / LLM apps
-vietnamworks,Reporting Data Analyst,Data / BI Analyst,Senior+,On-site,0.004,0.0026,0.9918,0.0015,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0049,0.1243,0.8692,0.0016,BI & reporting
-vietnamworks,Sales Business Intelligence Specialist,Data / BI Analyst,Mid,Unknown,0.0028,0.5495,0.4467,0.001,Data engineering
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0045,0.4447,0.5492,0.0016,BI & reporting
-vietnamworks,HR Data Analyst,Data / BI Analyst,Mid,On-site,0.0024,0.0014,0.9955,0.0008,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.1132,0.2476,0.6386,0.0006,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0042,0.0883,0.9061,0.0015,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0037,0.8383,0.1567,0.0013,Data engineering
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.7723,0.2252,0.0014,0.0011,GenAI / LLM apps
-vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.0044,0.0027,0.0019,0.991,ML / DL / CV
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.4641,0.1236,0.1303,0.282,GenAI / LLM apps
-vietnamworks,Data Engineer,Data Engineer,Mid,On-site,0.0045,0.9925,0.0017,0.0013,Data engineering
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.9979,0.0009,0.0007,0.0005,GenAI / LLM apps
-vietnamworks,Master Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0019,0.0891,0.9083,0.0006,BI & reporting
-vietnamworks,Data AI Specialist,AI Engineer,Senior+,Unknown,0.0733,0.0049,0.9192,0.0027,BI & reporting
-vietnamworks,BI Developer / Data Analyst,Data / BI Analyst,Mid,On-site,0.0211,0.4282,0.5496,0.0011,BI & reporting
-vietnamworks,Business Growth & Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0017,0.0011,0.9966,0.0006,BI & reporting
-vietnamworks,Data Scientist,Data Scientist,Senior+,Unknown,0.4665,0.0019,0.3817,0.1499,GenAI / LLM apps
-vietnamworks,Data Analyst Lead,Data / BI Analyst,Senior+,Unknown,0.0022,0.183,0.8142,0.0006,BI & reporting
-vietnamworks,Data Engineering & Governance Manager,Data Engineer,Senior+,Unknown,0.0043,0.5653,0.4291,0.0013,Data engineering
-vietnamworks,AI Engineer,AI Engineer,Mid,On-site,0.814,0.0015,0.0011,0.1834,GenAI / LLM apps
-vietnamworks,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0025,0.0014,0.9953,0.0008,BI & reporting
-vietnamworks,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0024,0.0014,0.9954,0.0008,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0047,0.4307,0.5629,0.0016,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0036,0.8061,0.0015,0.1888,Data engineering
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0068,0.0035,0.9879,0.0017,BI & reporting
-vietnamworks,Financial Data Management Specialist (MIS),Other,Mid,Unknown,0.0039,0.0021,0.9928,0.0012,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Senior+,On-site,0.7613,0.0025,0.2347,0.0014,GenAI / LLM apps
-vietnamworks,Data and Analytics Deputy Manager,Data / BI Analyst,Senior+,Unknown,0.0118,0.4245,0.5599,0.0038,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Hybrid,0.143,0.4872,0.3673,0.0025,Data engineering
-vietnamworks,Data Architecture & Platform Manager,Data Engineer,Senior+,Unknown,0.0021,0.9963,0.0009,0.0007,Data engineering
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0069,0.2462,0.7451,0.0018,BI & reporting
-vietnamworks,Data Control Manager,Other,Senior+,Unknown,0.0038,0.0025,0.9923,0.0014,BI & reporting
-vietnamworks,Data Governance and Operations Manager,Other,Senior+,Unknown,0.0021,0.5393,0.458,0.0006,Data engineering
-vietnamworks,AI Engineer - Robotics,AI Engineer,Mid,Unknown,0.0133,0.0077,0.0057,0.9733,ML / DL / CV
-vietnamworks,AI Engineer,AI Engineer,Mid,Remote,0.984,0.0071,0.005,0.0039,GenAI / LLM apps
-vietnamworks,Data Engineer,Data Engineer,Mid,On-site,0.0047,0.992,0.0018,0.0015,Data engineering
-vietnamworks,Operations Analyst,Data / BI Analyst,Mid,Unknown,0.2195,0.1987,0.5811,0.0008,BI & reporting
-vietnamworks,Artificial Intelligence Engineer,AI Engineer,Senior+,On-site,0.0057,0.0033,0.1133,0.8777,ML / DL / CV
-vietnamworks,AI Enablement Engineer,AI Engineer,Mid,Unknown,0.7151,0.0431,0.2412,0.0006,GenAI / LLM apps
-vietnamworks,Deputy CEO of Technology,Other,Senior+,Unknown,0.0039,0.366,0.629,0.001,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0062,0.0033,0.9886,0.0019,BI & reporting
-vietnamworks,Master Data Maintenance Executive,Other,Mid,Unknown,0.0039,0.0024,0.9925,0.0013,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0028,0.9367,0.027,0.0335,Data engineering
-vietnamworks,AI Solution Engineer,AI Engineer,Mid,Unknown,0.5795,0.4185,0.0011,0.0009,GenAI / LLM apps
-vietnamworks,Business Intelligence Analyst,Data / BI Analyst,Mid,Unknown,0.0032,0.0017,0.9941,0.001,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0038,0.9934,0.0016,0.0012,Data engineering
-vietnamworks,Customer Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0047,0.0027,0.991,0.0016,BI & reporting
-vietnamworks,CRM Data Analytics Manager,Data / BI Analyst,Senior+,On-site,0.0371,0.0011,0.9612,0.0006,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0027,0.0018,0.9946,0.001,BI & reporting
-vietnamworks,Data and AI Solution Architect,AI Engineer,Senior+,Unknown,0.0929,0.9052,0.0011,0.0009,Data engineering
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0033,0.0019,0.9938,0.0011,BI & reporting
-vietnamworks,Business Intelligence Specialist,Data / BI Analyst,Senior+,On-site,0.003,0.3558,0.6404,0.0008,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.8905,0.1071,0.0013,0.001,GenAI / LLM apps
-vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0035,0.9937,0.0016,0.0012,Data engineering
-vietnamworks,Business Intelligence Analyst,Data / BI Analyst,Senior+,Unknown,0.005,0.0023,0.9914,0.0013,BI & reporting
-vietnamworks,BI Reporting Specialist,Data / BI Analyst,Senior+,Unknown,0.0034,0.3197,0.6758,0.0011,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0046,0.992,0.0019,0.0015,Data engineering
-vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0037,0.633,0.362,0.0013,Data engineering
-vietnamworks,Business Intelligence & Process Automation Specialist,Data / BI Analyst,Mid,Unknown,0.0036,0.3496,0.6459,0.0009,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0049,0.7916,0.202,0.0014,Data engineering
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.228,0.0029,0.0606,0.7085,ML / DL / CV
-vietnamworks,Power Platform & BI Developer,Data / BI Analyst,Mid,On-site,0.1609,0.3774,0.4605,0.0013,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0722,0.0021,0.9245,0.0012,BI & reporting
-vietnamworks,Data Administrator,Other,Entry,Unknown,0.0069,0.0043,0.9864,0.0024,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0027,0.0018,0.9945,0.001,BI & reporting
-vietnamworks,Trade Analytics & Business Insights Manager,Data / BI Analyst,Senior+,Unknown,0.0023,0.0011,0.9961,0.0006,BI & reporting
-vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0041,0.9928,0.0018,0.0014,Data engineering
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0034,0.0021,0.9933,0.0012,BI & reporting
-vietnamworks,Data Analyst,Data / BI Analyst,Entry,Unknown,0.1406,0.0708,0.7877,0.0009,BI & reporting
-vietnamworks,SAP Master Data Specialist,Other,Mid,Unknown,0.0041,0.0025,0.9919,0.0015,BI & reporting
-vietnamworks,Data Analysis Supervisor,Other,Mid,Unknown,0.0033,0.0021,0.9935,0.0011,BI & reporting
-vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.5084,0.271,0.0019,0.2188,GenAI / LLM apps
-vietnamworks,AI Voice Data Contributor,AI Engineer,Entry,Remote,0.0105,0.005,0.4531,0.5314,ML / DL / CV
-vietnamworks,Data Analyst,Data / BI Analyst,Mid,On-site,0.0081,0.0043,0.9852,0.0024,BI & reporting
-vietnamworks,Data Quality Management Specialist,Other,Entry,Unknown,0.0048,0.8127,0.1807,0.0018,Data engineering
+site,title_cleaned,role,seniority_group,work_model,topic_0_Generative AI and LLM Application Development,topic_1_Data Engineering and Data Platform,"topic_2_Business Intelligence, Reporting and Business Analytics","topic_3_Machine Learning, Deep Learning and Computer Vision",dominant_topic
+itviec,AI Software Engineer,AI Engineer,,On-site,0.8909,0.0013,0.001,0.1068,Generative AI and LLM Application Development
+itviec,Agentic AI Backend Engineer,AI Engineer,,On-site,0.9596,0.0015,0.0011,0.0378,Generative AI and LLM Application Development
+itviec,AI Expert,AI Engineer,Senior+,On-site,0.4312,0.0026,0.528,0.0382,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Expert,AI Engineer,Senior+,On-site,0.4733,0.0033,0.4235,0.1,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,Entry,On-site,0.1202,0.002,0.0015,0.8763,"Machine Learning, Deep Learning and Computer Vision"
+itviec,AI Engineer,AI Engineer,,On-site,0.0201,0.0016,0.0012,0.9771,"Machine Learning, Deep Learning and Computer Vision"
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.074,0.002,0.0015,0.9224,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Data Governance Specialist,Other,,On-site,0.005,0.7109,0.2823,0.0018,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.9949,0.0022,0.0016,0.0013,Generative AI and LLM Application Development
+itviec,Data Steward,Other,Entry,On-site,0.0047,0.6273,0.3664,0.0017,Data Engineering and Data Platform
+itviec,Data Governance Expert,Other,Senior+,On-site,0.0045,0.7683,0.226,0.0013,Data Engineering and Data Platform
+itviec,Data Scientist,Data Scientist,Senior+,On-site,0.2632,0.0015,0.0011,0.7342,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Data Engineer,Data Engineer,Mid,On-site,0.0052,0.6246,0.2767,0.0935,Data Engineering and Data Platform
+itviec,Data Engineer,Data Engineer,Mid,On-site,0.0039,0.993,0.0017,0.0013,Data Engineering and Data Platform
+itviec,Data Analyst,Data / BI Analyst,Mid,Hybrid,0.0484,0.0292,0.9214,0.0009,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.795,0.2035,0.0008,0.0007,Generative AI and LLM Application Development
+itviec,Head of AI,AI Engineer,Senior+,On-site,0.7556,0.0022,0.2411,0.0012,Generative AI and LLM Application Development
+itviec,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0038,0.0021,0.9929,0.0012,"Business Intelligence, Reporting and Business Analytics"
+itviec,Data Engineer,Data Engineer,,On-site,0.0048,0.9067,0.0021,0.0864,Data Engineering and Data Platform
+itviec,AI Solution Architect,AI Engineer,Senior+,On-site,0.9935,0.0044,0.0012,0.001,Generative AI and LLM Application Development
+itviec,Data Analyst,Data / BI Analyst,Entry,On-site,0.0043,0.0537,0.9406,0.0013,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Engineer,AI Engineer,Senior+,Hybrid,0.9066,0.0914,0.0011,0.0009,Generative AI and LLM Application Development
+itviec,Credit Risk Model Validation,Other,Mid,On-site,0.1729,0.0015,0.8247,0.0009,"Business Intelligence, Reporting and Business Analytics"
+itviec,Analytics Engineer,Data Engineer,Senior+,On-site,0.4096,0.5887,0.0009,0.0007,Data Engineering and Data Platform
+itviec,Data Scientist,Data Scientist,Senior+,Hybrid,0.637,0.0014,0.1088,0.2528,Generative AI and LLM Application Development
+itviec,Data Scientist,Data Scientist,Senior+,On-site,0.5548,0.0013,0.3298,0.1141,Generative AI and LLM Application Development
+itviec,Solution Architect,Other,Senior+,On-site,0.0021,0.8344,0.1629,0.0007,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Mid,On-site,0.9669,0.0313,0.001,0.0008,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,,Unknown,0.3896,0.2597,0.1948,0.1558,Generative AI and LLM Application Development
+itviec,Bridge System Engineer,Other,Mid,On-site,0.6704,0.0019,0.3266,0.001,Generative AI and LLM Application Development
+itviec,Data Engineer,Data Engineer,Senior+,On-site,0.0045,0.993,0.0014,0.0011,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.9238,0.0749,0.0007,0.0006,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,Mid,On-site,0.7285,0.27,0.0009,0.0007,Generative AI and LLM Application Development
+itviec,Data Scientist,Data Scientist,Mid,On-site,0.0034,0.0328,0.2514,0.7123,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Data Quality Management Specialist,Other,Entry,On-site,0.005,0.9038,0.0894,0.0018,Data Engineering and Data Platform
+itviec,Data Engineer,Data Engineer,,On-site,0.0048,0.1673,0.8263,0.0016,"Business Intelligence, Reporting and Business Analytics"
+itviec,Fraud Detection Model Developer,Other,,On-site,0.0043,0.0025,0.5598,0.4334,"Business Intelligence, Reporting and Business Analytics"
+itviec,Data Solutions Architect,Other,Senior+,Hybrid,0.3607,0.6369,0.0014,0.0011,Data Engineering and Data Platform
+itviec,Data Engineer,Data Engineer,Senior+,On-site,0.002,0.9964,0.0009,0.0007,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Mid,Hybrid,0.9939,0.0027,0.0019,0.0015,Generative AI and LLM Application Development
+itviec,Data Engineer,Data Engineer,Mid,On-site,0.0079,0.9877,0.0025,0.002,Data Engineering and Data Platform
+itviec,Data Analyst,Data / BI Analyst,Senior+,On-site,0.3212,0.2721,0.406,0.0007,"Business Intelligence, Reporting and Business Analytics"
+itviec,Master Data Management Specialist,Other,Senior+,On-site,0.0039,0.0869,0.908,0.0012,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Engineer,AI Engineer,Mid,Hybrid,0.7933,0.0016,0.0011,0.2041,Generative AI and LLM Application Development
+itviec,Solution Architect,Other,Senior+,On-site,0.0845,0.9137,0.001,0.0008,Data Engineering and Data Platform
+itviec,Data Platform Engineer,Data Engineer,Senior+,On-site,0.0034,0.9944,0.0012,0.001,Data Engineering and Data Platform
+itviec,ML Engineer,ML Engineer,Entry,Hybrid,0.1144,0.0017,0.1506,0.7333,"Machine Learning, Deep Learning and Computer Vision"
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.6256,0.0015,0.0011,0.3719,Generative AI and LLM Application Development
+itviec,Data Analyst,Data / BI Analyst,Entry,On-site,0.5058,0.1713,0.3222,0.0007,Generative AI and LLM Application Development
+itviec,Machine Learning Engineer,ML Engineer,Mid,On-site,0.0043,0.1198,0.5071,0.3688,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.005,0.0023,0.0017,0.991,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.9977,0.001,0.0007,0.0006,Generative AI and LLM Application Development
+itviec,AI Operations Manager,AI Engineer,Senior+,Hybrid,0.4719,0.054,0.4734,0.0007,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Engineer,AI Engineer,Mid,Remote,0.9917,0.0036,0.0026,0.0021,Generative AI and LLM Application Development
+itviec,Data Solutions Architect / Lead Data Engineer,Data Engineer,Senior+,On-site,0.0032,0.9947,0.0012,0.0009,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.7235,0.2336,0.0423,0.0007,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,Mid,On-site,0.3415,0.0016,0.1172,0.5397,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Machine Learning Engineering Manager,ML Engineer,Senior+,On-site,0.003,0.0017,0.0012,0.994,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Data Architect / Lead Data Engineer,Data Engineer,Senior+,On-site,0.0052,0.8106,0.1823,0.0018,Data Engineering and Data Platform
+itviec,Business Model Validation Analyst,Data / BI Analyst,Senior+,On-site,0.0854,0.0033,0.7393,0.1721,"Business Intelligence, Reporting and Business Analytics"
+itviec,Data Architect,Data Engineer,Senior+,On-site,0.003,0.7015,0.2946,0.0009,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Entry,On-site,0.0048,0.0026,0.0019,0.9907,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Data Governance Specialist,Other,Senior+,On-site,0.0044,0.2777,0.7164,0.0014,"Business Intelligence, Reporting and Business Analytics"
+itviec,Tech Lead AI Automation & E-commerce Platform,AI Engineer,Senior+,On-site,0.88,0.0015,0.1176,0.0008,Generative AI and LLM Application Development
+itviec,AI Tech Lead,AI Engineer,Senior+,Hybrid,0.8989,0.0997,0.0008,0.0006,Generative AI and LLM Application Development
+itviec,Data Governance Specialist,Other,Mid,On-site,0.0015,0.7172,0.2808,0.0005,Data Engineering and Data Platform
+itviec,Software Engineer,Other,Senior+,On-site,0.0063,0.884,0.1078,0.0019,Data Engineering and Data Platform
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.7312,0.2672,0.0009,0.0007,Generative AI and LLM Application Development
+itviec,Data Engineer,Data Engineer,Senior+,Hybrid,0.0214,0.8507,0.1264,0.0015,Data Engineering and Data Platform
+itviec,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.0033,0.0019,0.0013,0.9935,"Machine Learning, Deep Learning and Computer Vision"
+itviec,AI Automation Engineer,AI Engineer,,On-site,0.3789,0.001,0.6195,0.0006,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Agent Engineer,AI Engineer,Entry,On-site,0.9975,0.0011,0.0008,0.0006,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,Senior+,Hybrid,0.8088,0.0021,0.1879,0.0012,Generative AI and LLM Application Development
+itviec,AI Intern,AI Engineer,Entry,On-site,0.0187,0.0108,0.2114,0.7592,"Machine Learning, Deep Learning and Computer Vision"
+itviec,Forward Deployed Engineer,Other,,Hybrid,0.9639,0.0016,0.0335,0.0009,Generative AI and LLM Application Development
+itviec,Data Science & Data Analytics/Data Engineering Intern,Data Scientist,Entry,On-site,0.019,0.1763,0.53,0.2747,"Business Intelligence, Reporting and Business Analytics"
+itviec,AI Engineer,AI Engineer,Senior+,Hybrid,0.9976,0.0011,0.0008,0.0006,Generative AI and LLM Application Development
+itviec,Data Engineer,Data Engineer,Senior+,On-site,0.004,0.9033,0.0015,0.0912,Data Engineering and Data Platform
+itviec,AI Data Engineer,Data Engineer,Senior+,On-site,0.4218,0.5745,0.0021,0.0017,Data Engineering and Data Platform
+itviec,AI Software Engineer,AI Engineer,,On-site,0.9952,0.0021,0.0015,0.0012,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,Entry,On-site,0.8521,0.0567,0.0018,0.0894,Generative AI and LLM Application Development
+itviec,Data & AI Automation Intern,AI Engineer,Entry,On-site,0.2374,0.0026,0.7585,0.0015,"Business Intelligence, Reporting and Business Analytics"
+itviec,Business Intelligence Developer,Data / BI Analyst,Mid,On-site,0.0049,0.2204,0.7729,0.0017,"Business Intelligence, Reporting and Business Analytics"
+itviec,Applied AI Engineer,AI Engineer,Senior+,On-site,0.9972,0.0012,0.0009,0.0007,Generative AI and LLM Application Development
+itviec,Data Engineer,Data Engineer,Senior+,On-site,0.0036,0.9297,0.0013,0.0655,Data Engineering and Data Platform
+itviec,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.5237,0.1667,0.0848,0.2247,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.0067,0.0038,0.0028,0.9867,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.9963,0.0017,0.0012,0.0009,Generative AI and LLM Application Development
+itviec,Master Data Specialist,Other,Mid,On-site,0.0042,0.0025,0.9919,0.0014,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Go Engineer,Other,Entry,Remote,0.9966,0.0015,0.0011,0.0009,Generative AI and LLM Application Development
+itviec,AI Engineer,AI Engineer,Senior+,On-site,0.9968,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.8871,0.0049,0.0035,0.1044,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,Hybrid,0.9969,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,On-site,0.3653,0.0021,0.0015,0.6312,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Entry,On-site,0.5552,0.0053,0.0039,0.4356,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Entry,Unknown,0.6973,0.0023,0.0017,0.2987,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.9972,0.0012,0.0009,0.0007,Generative AI and LLM Application Development
+linkedin,AI Research Scientist,AI Engineer,Senior+,Unknown,0.0061,0.0034,0.0025,0.988,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI/ML Engineer,ML Engineer,Senior+,Hybrid,0.3706,0.0037,0.0026,0.6231,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Data Engineer,Data Engineer,Entry,Hybrid,0.138,0.8591,0.0016,0.0013,Data Engineering and Data Platform
+linkedin,AI/ML Engineer,ML Engineer,Mid,On-site,0.9952,0.0021,0.0015,0.0012,Generative AI and LLM Application Development
+linkedin,AI Software Engineer,AI Engineer,Mid,Unknown,0.7088,0.2897,0.0008,0.0006,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,,Unknown,0.0197,0.0016,0.0011,0.9776,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9955,0.002,0.0014,0.0011,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Entry,Unknown,0.0046,0.0696,0.0017,0.9241,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Research Intern,AI Engineer,Entry,On-site,0.3243,0.0024,0.0018,0.6715,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Entry,On-site,0.1804,0.0016,0.0012,0.8168,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,"AI Engineer, Inference",AI Engineer,Senior+,Unknown,0.1367,0.0421,0.0013,0.8199,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Rust Engineer,Other,Entry,Remote,0.9963,0.0016,0.0012,0.0009,Generative AI and LLM Application Development
+linkedin,AI Engineer Lead,AI Engineer,Senior+,Hybrid,0.9969,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,AI & Machine Learning Engineer,ML Engineer,Senior+,Remote,0.7758,0.0013,0.001,0.2219,Generative AI and LLM Application Development
+linkedin,JavaScript Engineer,Other,Mid,Remote,0.9969,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,Data Scientist,Data Scientist,Senior+,Hybrid,0.818,0.0014,0.1211,0.0595,Generative AI and LLM Application Development
+linkedin,AI Researcher,AI Engineer,Senior+,On-site,0.6302,0.0012,0.0009,0.3677,Generative AI and LLM Application Development
+linkedin,Data Engineer,Data Engineer,,Unknown,0.0107,0.9816,0.0043,0.0034,Data Engineering and Data Platform
+linkedin,Embedded AI Software Engineer,AI Engineer,Mid,On-site,0.0023,0.0014,0.001,0.9953,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Mid,Unknown,0.4484,0.1381,0.1262,0.2873,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,Hybrid,0.9963,0.0016,0.0012,0.0009,Generative AI and LLM Application Development
+linkedin,C Engineer,Other,Senior+,Remote,0.9964,0.0016,0.0011,0.0009,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,,Unknown,0.004,0.0022,0.0016,0.9922,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Data Engineer,Data Engineer,Entry,Unknown,0.1941,0.4564,0.348,0.0014,Data Engineering and Data Platform
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.0042,0.0019,0.0014,0.9925,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.0025,0.0012,0.0009,0.9954,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Research Intern,AI Engineer,Entry,Unknown,0.0052,0.0029,0.0021,0.9898,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Model Reinforcement Specialist,AI Engineer,Entry,Unknown,0.6681,0.0024,0.3282,0.0013,Generative AI and LLM Application Development
+linkedin,AI/ML Scientist,ML Engineer,Senior+,Unknown,0.8361,0.0013,0.0009,0.1617,Generative AI and LLM Application Development
+linkedin,Software Developer,Other,Entry,Unknown,0.0058,0.1356,0.8569,0.0018,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Research Engineer,Other,,Remote,0.9945,0.0024,0.0017,0.0014,Generative AI and LLM Application Development
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.2174,0.0226,0.0014,0.7586,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Data Engineer,Data Engineer,Mid,Hybrid,0.0072,0.9879,0.0027,0.0022,Data Engineering and Data Platform
+linkedin,Analytics Engineer,Data Engineer,Senior+,Unknown,0.0283,0.9659,0.0032,0.0025,Data Engineering and Data Platform
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.1895,0.0014,0.0011,0.808,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Data Engineer,Data Engineer,Mid,Unknown,0.0034,0.9941,0.0014,0.0011,Data Engineering and Data Platform
+linkedin,Scala Engineer,Other,Senior+,Remote,0.9965,0.0015,0.0011,0.0009,Generative AI and LLM Application Development
+linkedin,Software Engineer,Other,Senior+,Unknown,0.9973,0.0012,0.0008,0.0007,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Entry,Unknown,0.2765,0.0019,0.0013,0.7203,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,,On-site,0.0043,0.0024,0.0017,0.9916,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,Remote,0.8454,0.0014,0.001,0.1522,Generative AI and LLM Application Development
+linkedin,Python Engineer,Other,Senior+,Remote,0.9959,0.0018,0.0013,0.001,Generative AI and LLM Application Development
+linkedin,BI Engineer,Data / BI Analyst,Mid,Unknown,0.0039,0.7992,0.1958,0.0011,Data Engineering and Data Platform
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.9387,0.0038,0.0027,0.0547,Generative AI and LLM Application Development
+linkedin,Biomedical Engineer,Other,Mid,Unknown,0.93,0.0021,0.0667,0.0012,Generative AI and LLM Application Development
+linkedin,Deep Learning Algorithm Engineer,ML Engineer,Senior+,Unknown,0.005,0.0023,0.0016,0.9911,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Mid,On-site,0.0035,0.2137,0.4904,0.2925,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Generative AI Engineer,AI Engineer,Senior+,Unknown,0.0596,0.0019,0.0014,0.9371,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.8838,0.0008,0.0006,0.1148,Generative AI and LLM Application Development
+linkedin,Data & Platform Engineer,Other,Mid,On-site,0.1212,0.8753,0.002,0.0016,Data Engineering and Data Platform
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9973,0.0012,0.0008,0.0007,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,On-site,0.754,0.0011,0.0008,0.2441,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.997,0.0013,0.0009,0.0007,Generative AI and LLM Application Development
+linkedin,AI Technical Lead,AI Engineer,Senior+,Unknown,0.9748,0.0227,0.0014,0.0011,Generative AI and LLM Application Development
+linkedin,AI Developer,AI Engineer,Senior+,On-site,0.4873,0.0021,0.0015,0.5091,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Search Engine Evaluator,Other,Entry,Remote,0.5518,0.0033,0.0023,0.4426,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,On-site,0.958,0.0019,0.0391,0.0011,Generative AI and LLM Application Development
+linkedin,Quality Analysis System Engineer,Other,,On-site,0.0055,0.0024,0.9907,0.0014,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Data Engineer,Data Engineer,Mid,Hybrid,0.2137,0.7306,0.0542,0.0015,Data Engineering and Data Platform
+linkedin,Data Scientist,Data Scientist,Mid,On-site,0.4506,0.003,0.1685,0.378,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9935,0.0028,0.002,0.0016,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Hybrid,0.8306,0.007,0.1587,0.0037,Generative AI and LLM Application Development
+linkedin,Ruby Engineer,Other,Entry,Remote,0.9964,0.0016,0.0011,0.0009,Generative AI and LLM Application Development
+linkedin,AI Platform Engineer,AI Engineer,Senior+,Hybrid,0.2094,0.7889,0.0009,0.0007,Data Engineering and Data Platform
+linkedin,Algorithm Research Engineer,Other,Senior+,On-site,0.2327,0.0024,0.2161,0.5488,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0046,0.9921,0.0019,0.0015,Data Engineering and Data Platform
+linkedin,Python and Kubernetes Software Engineer,Other,Mid,Remote,0.318,0.4252,0.0012,0.2556,Data Engineering and Data Platform
+linkedin,Agentic AI Expert,AI Engineer,Senior+,Unknown,0.6659,0.0025,0.0018,0.3298,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Hybrid,0.9957,0.0019,0.0013,0.0011,Generative AI and LLM Application Development
+linkedin,TypeScript Engineer,Other,Mid,Remote,0.996,0.0017,0.0012,0.001,Generative AI and LLM Application Development
+linkedin,Machine Learning Engineer,ML Engineer,Senior+,Hybrid,0.835,0.0023,0.0016,0.1611,Generative AI and LLM Application Development
+linkedin,BI Engineer,Data / BI Analyst,Senior+,On-site,0.1893,0.6637,0.1463,0.0007,Data Engineering and Data Platform
+linkedin,ServiceNow CSM AI Expert,AI Engineer,Senior+,Remote,0.9757,0.0107,0.0076,0.006,Generative AI and LLM Application Development
+linkedin,AI Data Governance Engineer,AI Engineer,Senior+,Unknown,0.396,0.6017,0.0013,0.001,Data Engineering and Data Platform
+linkedin,Integrations Engineer,Other,Senior+,Hybrid,0.257,0.7406,0.0013,0.0011,Data Engineering and Data Platform
+linkedin,Software Engineer,Other,,Remote,0.995,0.0022,0.0016,0.0012,Generative AI and LLM Application Development
+linkedin,Machine Learning Engineer,ML Engineer,,Remote,0.529,0.0023,0.0016,0.4671,Generative AI and LLM Application Development
+linkedin,AI Research and Development Engineer,AI Engineer,Entry,On-site,0.9965,0.0015,0.0011,0.0009,Generative AI and LLM Application Development
+linkedin,Automation Consultant,Other,Mid,Unknown,0.6965,0.0014,0.3013,0.0008,Generative AI and LLM Application Development
+linkedin,Analytics Engineer,Data Engineer,Senior+,Unknown,0.0055,0.9909,0.002,0.0016,Data Engineering and Data Platform
+linkedin,Agentic AI Engineer,AI Engineer,,Unknown,0.8632,0.0014,0.001,0.1344,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.8952,0.103,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,Staff Software Engineer,Other,Senior+,Hybrid,0.8573,0.1406,0.0012,0.001,Generative AI and LLM Application Development
+linkedin,Automation Technician,Other,Mid,On-site,0.0064,0.1776,0.6395,0.1764,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Data Engineer,Data Engineer,Senior+,Hybrid,0.0055,0.9909,0.002,0.0016,Data Engineering and Data Platform
+linkedin,Generative AI Engineer,AI Engineer,Senior+,Unknown,0.7063,0.0011,0.0217,0.2709,Generative AI and LLM Application Development
+linkedin,Scientific Computing Expert,Other,Senior+,Remote,0.2187,0.0069,0.005,0.7694,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Research Engineer,Other,Senior+,Remote,0.6811,0.0038,0.313,0.0021,Generative AI and LLM Application Development
+linkedin,Software Engineer,Other,Senior+,On-site,0.1903,0.8066,0.0017,0.0013,Data Engineering and Data Platform
+linkedin,AI Plugins Engineer,AI Engineer,Senior+,Hybrid,0.954,0.0029,0.0415,0.0016,Generative AI and LLM Application Development
+linkedin,AI Engineer Lead,AI Engineer,Senior+,Unknown,0.9028,0.0962,0.0005,0.0004,Generative AI and LLM Application Development
+linkedin,Biomedical Engineer,Other,,Remote,0.4942,0.0042,0.0031,0.4985,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,On-site,0.0033,0.0019,0.0014,0.9934,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,MLOps Engineer,Other,Entry,Unknown,0.6429,0.0024,0.0017,0.3531,Generative AI and LLM Application Development
+linkedin,Voice AI Engineer,AI Engineer,Senior+,On-site,0.3057,0.0016,0.0011,0.6915,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Forward Deployed Engineer,Other,Mid,Unknown,0.9968,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0025,0.996,0.0008,0.0006,Data Engineering and Data Platform
+linkedin,Software Engineer,Other,,Remote,0.9929,0.0031,0.0022,0.0018,Generative AI and LLM Application Development
+linkedin,Speech AI Engineer,AI Engineer,Mid,On-site,0.3712,0.0014,0.001,0.6264,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Machine Learning Scientist,ML Engineer,Senior+,Unknown,0.2871,0.0016,0.0012,0.7101,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.0022,0.0011,0.0008,0.9959,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Applied AI Engineer,AI Engineer,Senior+,Unknown,0.7664,0.2315,0.0012,0.0009,Generative AI and LLM Application Development
+linkedin,Software Engineer,Other,Senior+,Hybrid,0.9487,0.0026,0.0472,0.0015,Generative AI and LLM Application Development
+linkedin,AI Software Engineer,AI Engineer,Senior+,Remote,0.789,0.0021,0.2077,0.0012,Generative AI and LLM Application Development
+linkedin,Process Transformation Engineer,Other,Senior+,On-site,0.0027,0.4877,0.5089,0.0007,"Business Intelligence, Reporting and Business Analytics"
+linkedin,AI Coding Tools Expert,AI Engineer,,Remote,0.9945,0.0024,0.0017,0.0014,Generative AI and LLM Application Development
+linkedin,Research Engineer,Other,Senior+,Remote,0.7375,0.0029,0.0021,0.2574,Generative AI and LLM Application Development
+linkedin,AI Engineer - Autonomous Driving Perception,AI Engineer,Senior+,Unknown,0.0043,0.0025,0.0018,0.9914,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Research Engineer,AI Engineer,Senior+,Unknown,0.6563,0.0014,0.001,0.3413,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9976,0.0011,0.0007,0.0006,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,,Unknown,0.0046,0.0027,0.002,0.9907,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,R Engineer,Other,Mid,Remote,0.85,0.0016,0.1474,0.001,Generative AI and LLM Application Development
+linkedin,AI Engineer / AI Researcher,AI Engineer,Senior+,Hybrid,0.8515,0.0014,0.001,0.146,Generative AI and LLM Application Development
+linkedin,Computer Vision Engineer,ML Engineer,Senior+,On-site,0.0022,0.0012,0.0008,0.9958,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Software Engineer,Other,Mid,Remote,0.6596,0.3377,0.0015,0.0012,Generative AI and LLM Application Development
+linkedin,AI Workflow Intern,AI Engineer,Entry,Hybrid,0.5536,0.0074,0.4348,0.0042,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Hybrid,0.6837,0.0015,0.001,0.3138,Generative AI and LLM Application Development
+linkedin,Forward Deployed Engineer,Other,Senior+,Hybrid,0.84,0.0029,0.1555,0.0016,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,Remote,0.6305,0.0178,0.0016,0.35,Generative AI and LLM Application Development
+linkedin,Artificial Intelligence Engineer,AI Engineer,Senior+,Unknown,0.003,0.0016,0.0011,0.9944,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Research Scientist,Other,Senior+,Hybrid,0.3183,0.0011,0.0008,0.6799,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.2845,0.001,0.0007,0.7138,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.0022,0.0011,0.0008,0.9959,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Mid,On-site,0.9951,0.0022,0.0015,0.0012,Generative AI and LLM Application Development
+linkedin,Software Engineer,Other,,Remote,0.9967,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,CAD Engineer,Other,Senior+,Remote,0.7138,0.0069,0.005,0.2743,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.996,0.0017,0.0013,0.001,Generative AI and LLM Application Development
+linkedin,Data Scientist,Data Scientist,Senior+,On-site,0.4358,0.0018,0.0753,0.4871,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Enablement Engineer,AI Engineer,Senior+,Unknown,0.9576,0.0019,0.0393,0.0011,Generative AI and LLM Application Development
+linkedin,GPU Programming Software Engineer,Other,Senior+,Remote,0.0116,0.006,0.0043,0.9781,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.8263,0.0013,0.1717,0.0007,Generative AI and LLM Application Development
+linkedin,AI Tech Lead,AI Engineer,Senior+,Unknown,0.8723,0.1262,0.0008,0.0007,Generative AI and LLM Application Development
+linkedin,Data Engineer,Data Engineer,Senior+,Hybrid,0.4836,0.4367,0.0018,0.0779,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9976,0.0011,0.0008,0.0006,Generative AI and LLM Application Development
+linkedin,Mechanical Engineer,Other,Senior+,Remote,0.9924,0.0033,0.0024,0.0019,Generative AI and LLM Application Development
+linkedin,AI Tech Lead,AI Engineer,Senior+,On-site,0.7348,0.2631,0.0012,0.0009,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Mid,On-site,0.5449,0.4534,0.0009,0.0007,Generative AI and LLM Application Development
+linkedin,Forward Deploy Engineer,Other,Senior+,Unknown,0.9956,0.0019,0.0014,0.0011,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.3874,0.0012,0.0009,0.6105,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,AI Scenario Creator,AI Engineer,,Unknown,0.1828,0.006,0.8077,0.0035,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Algorithm Research Engineer,Other,Entry,Unknown,0.0113,0.0063,0.0046,0.9779,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Computer Vision Engineer,ML Engineer,Senior+,On-site,0.5423,0.0019,0.0013,0.4544,Generative AI and LLM Application Development
+linkedin,Forward Deployed Engineer,Other,Entry,Remote,0.0098,0.9842,0.0034,0.0027,Data Engineering and Data Platform
+linkedin,Java Engineer,Other,Senior+,Remote,0.9962,0.0016,0.0012,0.0009,Generative AI and LLM Application Development
+linkedin,Data Engineer,Data Engineer,Entry,On-site,0.0035,0.9944,0.0012,0.0009,Data Engineering and Data Platform
+linkedin,iOS Engineer,Other,Mid,Remote,0.9958,0.0018,0.0013,0.0011,Generative AI and LLM Application Development
+linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0018,0.9969,0.0008,0.0006,Data Engineering and Data Platform
+linkedin,Business Intelligence Engineer,Data / BI Analyst,Entry,Hybrid,0.004,0.6738,0.3212,0.001,Data Engineering and Data Platform
+linkedin,Data Engineer,Data Engineer,Entry,Unknown,0.399,0.5962,0.0027,0.0021,Data Engineering and Data Platform
+linkedin,Data Engineer,Data Engineer,Mid,Unknown,0.3355,0.6622,0.0013,0.001,Data Engineering and Data Platform
+linkedin,AI Coach,AI Engineer,Senior+,Hybrid,0.8762,0.0013,0.1217,0.0007,Generative AI and LLM Application Development
+linkedin,Agentic Systems Engineer,AI Engineer,Senior+,Unknown,0.9968,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+linkedin,Data Engineer,Data Engineer,Senior+,Unknown,0.0054,0.9907,0.0022,0.0017,Data Engineering and Data Platform
+linkedin,AI Application Engineer,AI Engineer,Mid,On-site,0.7834,0.2146,0.0011,0.0009,Generative AI and LLM Application Development
+linkedin,AI Engineer,AI Engineer,Senior+,Unknown,0.9975,0.0011,0.0008,0.0006,Generative AI and LLM Application Development
+linkedin,MLOps Engineer,Other,Senior+,On-site,0.004,0.245,0.0014,0.7495,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,Audio Engineer,Other,,Remote,0.2819,0.0024,0.4825,0.2332,"Business Intelligence, Reporting and Business Analytics"
+linkedin,AI Engineer Lead,AI Engineer,Senior+,On-site,0.5551,0.002,0.0014,0.4415,Generative AI and LLM Application Development
+linkedin,Project Lead – Software Engineering,Other,Senior+,Remote,0.7291,0.0246,0.245,0.0013,Generative AI and LLM Application Development
+linkedin,Edge AI Application Engineer,AI Engineer,Mid,Unknown,0.0136,0.0036,0.0026,0.9801,"Machine Learning, Deep Learning and Computer Vision"
+linkedin,EV Station Technician,Other,Senior+,Hybrid,0.7503,0.0018,0.152,0.096,Generative AI and LLM Application Development
+topcv,Data Governance Specialist,Other,Senior+,On-site,0.0029,0.4682,0.528,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topcv,Marketing Data Analyst,Data / BI Analyst,Mid,On-site,0.0066,0.0038,0.9875,0.0021,"Business Intelligence, Reporting and Business Analytics"
+linkedin,Data Engineer,Data Engineer,Mid,Unknown,0.0064,0.9886,0.0028,0.0022,Data Engineering and Data Platform
+linkedin,Data Engineer Manager,Data Engineer,Senior+,Unknown,0.0047,0.9921,0.0018,0.0014,Data Engineering and Data Platform
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0079,0.9876,0.0025,0.002,Data Engineering and Data Platform
+topcv,Data Engineer,Data Engineer,Mid,On-site,0.0045,0.575,0.3136,0.1068,Data Engineering and Data Platform
+linkedin,Data Platform Engineer,Data Engineer,Senior+,Unknown,0.0026,0.9956,0.001,0.0008,Data Engineering and Data Platform
+topcv,AI Enablement Associate,AI Engineer,Entry,On-site,0.3896,0.2597,0.1948,0.1558,Generative AI and LLM Application Development
+topcv,Data Labeling Specialist,Other,Entry,On-site,0.0152,0.0092,0.2293,0.7463,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.7111,0.2861,0.0016,0.0013,Generative AI and LLM Application Development
+linkedin,CFD Engineer,Other,Senior+,Remote,0.7616,0.0564,0.0048,0.1771,Generative AI and LLM Application Development
+topcv,Data Analytics Executive,Data / BI Analyst,Mid,On-site,0.0033,0.0018,0.9939,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,BI Analyst,Data / BI Analyst,Mid,On-site,0.0022,0.2544,0.7427,0.0007,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.0029,0.0015,0.0681,0.9275,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Financial Data Analyst,Data / BI Analyst,Mid,On-site,0.0034,0.0795,0.9162,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Operations,Other,Mid,On-site,0.0027,0.4247,0.5717,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI & Operations Systems Engineer,AI Engineer,Entry,On-site,0.4065,0.0019,0.5905,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0048,0.9925,0.0015,0.0012,Data Engineering and Data Platform
+topcv,AI Agent & Automation Workflow Engineer,AI Engineer,Senior+,On-site,0.4798,0.2019,0.1762,0.1421,Generative AI and LLM Application Development
+topcv,Data Architect,Data Engineer,Senior+,On-site,0.0033,0.9944,0.0013,0.001,Data Engineering and Data Platform
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.8055,0.0022,0.0016,0.1907,Generative AI and LLM Application Development
+topcv,Data Scientist,Data Scientist,Senior+,On-site,0.0988,0.056,0.0933,0.7519,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Scientist,Data Scientist,Entry,On-site,0.0963,0.0014,0.4407,0.4616,"Machine Learning, Deep Learning and Computer Vision"
+topcv,IT AI & Automation Engineer,AI Engineer,Entry,On-site,0.3127,0.0038,0.6814,0.0021,"Business Intelligence, Reporting and Business Analytics"
+topcv,Reverse Engineer,Other,Entry,On-site,0.0079,0.5196,0.4706,0.0019,Data Engineering and Data Platform
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.9636,0.002,0.0333,0.0011,Generative AI and LLM Application Development
+topcv,AI Application Engineer,AI Engineer,Mid,On-site,0.1848,0.1957,0.4871,0.1325,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Tools Developer,AI Engineer,Entry,On-site,0.4455,0.0024,0.5507,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.0048,0.0026,0.0018,0.9908,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.6116,0.0034,0.383,0.0019,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.9911,0.0039,0.0028,0.0022,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Mid,Unknown,0.9609,0.0015,0.0367,0.0009,Generative AI and LLM Application Development
+topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.005,0.0031,0.9901,0.0018,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0045,0.1952,0.799,0.0013,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0029,0.0015,0.9948,0.0008,"Business Intelligence, Reporting and Business Analytics"
+topcv,Workforce Business Intelligence Analyst,Data / BI Analyst,Senior+,On-site,0.0033,0.002,0.9936,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.6937,0.003,0.0022,0.3011,Generative AI and LLM Application Development
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0037,0.0021,0.9931,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.995,0.0022,0.0016,0.0012,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.6048,0.3876,0.0043,0.0033,Generative AI and LLM Application Development
+topcv,Data Engineer,Data Engineer,Entry,On-site,0.0068,0.5417,0.4494,0.0021,Data Engineering and Data Platform
+topcv,IT AI Specialist,AI Engineer,Entry,On-site,0.6539,0.0027,0.3419,0.0015,Generative AI and LLM Application Development
+topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.028,0.0019,0.969,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Mid,On-site,0.0063,0.99,0.0021,0.0016,Data Engineering and Data Platform
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.0039,0.002,0.0014,0.9927,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Platform Administrator,Data Engineer,Mid,On-site,0.0046,0.4769,0.5169,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Developer,AI Engineer,Mid,On-site,0.8902,0.1079,0.0011,0.0008,Generative AI and LLM Application Development
+topcv,LLMOps Engineer,AI Engineer,Mid,On-site,0.5557,0.0061,0.0043,0.4339,Generative AI and LLM Application Development
+topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0051,0.5005,0.4928,0.0017,Data Engineering and Data Platform
+topcv,Operations & Financial Data Analyst,Data / BI Analyst,Senior+,Hybrid,0.1013,0.0028,0.8943,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topcv,Robot Operations Intern,Other,Entry,On-site,0.0059,0.0031,0.9893,0.0018,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0037,0.9459,0.0494,0.0011,Data Engineering and Data Platform
+topcv,Data Annotator,Other,Entry,On-site,0.0087,0.0049,0.776,0.2104,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0049,0.901,0.0724,0.0217,Data Engineering and Data Platform
+topcv,Audit Data Analytics Specialist,Data / BI Analyst,Mid,On-site,0.0033,0.3709,0.6249,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.4699,0.0015,0.0011,0.5275,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.3058,0.0024,0.1179,0.5739,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Specialist,AI Engineer,Mid,On-site,0.9002,0.0016,0.0972,0.0009,Generative AI and LLM Application Development
+topcv,Data Analyst / Data Scientist,Data Scientist,Senior+,On-site,0.1033,0.002,0.6547,0.2401,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.5509,0.0024,0.0017,0.4451,Generative AI and LLM Application Development
+topcv,Data Integration Engineer,Other,Senior+,On-site,0.0064,0.9895,0.0023,0.0018,Data Engineering and Data Platform
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.019,0.273,0.7067,0.0013,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst Team Lead,Data / BI Analyst,Senior+,On-site,0.0059,0.0038,0.9882,0.0021,"Business Intelligence, Reporting and Business Analytics"
+topcv,Solution Architect,Other,Senior+,On-site,0.103,0.8411,0.001,0.055,Data Engineering and Data Platform
+topcv,Data Annotation Team Lead,Other,Senior+,On-site,0.0102,0.0045,0.9827,0.0026,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Scientist,Data Scientist,Senior+,On-site,0.0028,0.0016,0.3334,0.6621,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.5464,0.45,0.002,0.0016,Generative AI and LLM Application Development
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0854,0.9108,0.0021,0.0017,Data Engineering and Data Platform
+topcv,AI Expert,AI Engineer,Senior+,On-site,0.3045,0.0026,0.4957,0.1972,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0054,0.991,0.0021,0.0016,Data Engineering and Data Platform
+topcv,AI Leader,AI Engineer,Senior+,On-site,0.9972,0.0012,0.0009,0.0007,Generative AI and LLM Application Development
+topcv,Machine Learning Engineering Manager,ML Engineer,Senior+,On-site,0.0031,0.0018,0.0013,0.9938,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Machine Learning Engineer,ML Engineer,Senior+,On-site,0.0035,0.002,0.0014,0.9932,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Engineer Lead,Data Engineer,Senior+,On-site,0.0047,0.7319,0.262,0.0013,Data Engineering and Data Platform
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0044,0.8711,0.0017,0.1228,Data Engineering and Data Platform
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0049,0.6166,0.3768,0.0017,Data Engineering and Data Platform
+topcv,Data Engineer,Data Engineer,Mid,On-site,0.0047,0.8085,0.1852,0.0016,Data Engineering and Data Platform
+topcv,Business Model Validation Analyst,Data / BI Analyst,Senior+,On-site,0.0064,0.0029,0.8116,0.1791,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Scientist,AI Engineer,Senior+,On-site,0.9934,0.0029,0.0021,0.0016,Generative AI and LLM Application Development
+topcv,Automation Engineer - Machine Vision Programming,Other,Entry,On-site,0.1338,0.0897,0.0654,0.7111,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Staff,Other,Entry,On-site,0.0061,0.004,0.9875,0.0023,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0049,0.6242,0.352,0.0188,Data Engineering and Data Platform
+topcv,Data Labeling Specialist,Other,Entry,On-site,0.0054,0.0025,0.9906,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Developer,AI Engineer,Mid,On-site,0.9948,0.0023,0.0016,0.0013,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.2003,0.0018,0.0854,0.7125,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Governance Expert,Other,Senior+,On-site,0.006,0.721,0.2709,0.0021,Data Engineering and Data Platform
+topcv,Data Analyst Team Lead,Data / BI Analyst,Senior+,On-site,0.0025,0.1387,0.8582,0.0007,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.3564,0.1239,0.1124,0.4073,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data & AI Team Lead,AI Engineer,Senior+,On-site,0.0316,0.3841,0.5826,0.0018,"Business Intelligence, Reporting and Business Analytics"
+topcv,Business Intelligence Lead,Data / BI Analyst,Senior+,On-site,0.0109,0.4874,0.4991,0.0027,"Business Intelligence, Reporting and Business Analytics"
+topcv,Head of AI,AI Engineer,Senior+,On-site,0.3635,0.0067,0.6261,0.0037,"Business Intelligence, Reporting and Business Analytics"
+topcv,Head of Data,Other,Senior+,On-site,0.0046,0.3263,0.6677,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.9957,0.0019,0.0013,0.0011,Generative AI and LLM Application Development
+topcv,Data Team Leader,Other,Senior+,On-site,0.0031,0.995,0.0011,0.0009,Data Engineering and Data Platform
+topcv,Python Automation Engineer,Other,Entry,On-site,0.0135,0.0046,0.9794,0.0025,"Business Intelligence, Reporting and Business Analytics"
+topcv,Head of AI,AI Engineer,Senior+,On-site,0.7653,0.0022,0.2313,0.0012,Generative AI and LLM Application Development
+topcv,BI Architect,Data / BI Analyst,Senior+,On-site,0.0062,0.708,0.2845,0.0012,Data Engineering and Data Platform
+topcv,AI Agent Engineer,AI Engineer,Entry,On-site,0.9968,0.0014,0.001,0.0008,Generative AI and LLM Application Development
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0029,0.9948,0.0013,0.001,Data Engineering and Data Platform
+topcv,IT Intern,Other,Entry,On-site,0.2447,0.0117,0.7371,0.0065,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0043,0.9928,0.0016,0.0013,Data Engineering and Data Platform
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0029,0.0018,0.9942,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.7474,0.0015,0.0011,0.25,Generative AI and LLM Application Development
+topcv,Edge AI Engineer,AI Engineer,Entry,On-site,0.078,0.0021,0.0015,0.9184,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.075,0.1146,0.8093,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,Applied AI Engineer,AI Engineer,Entry,On-site,0.7239,0.0868,0.0571,0.1322,Generative AI and LLM Application Development
+topcv,Artificial Intelligence Engineer,AI Engineer,Senior+,On-site,0.6561,0.0022,0.3405,0.0012,Generative AI and LLM Application Development
+topcv,Data Engineer,Data Engineer,Entry,On-site,0.0059,0.9894,0.0026,0.0021,Data Engineering and Data Platform
+topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0107,0.0406,0.946,0.0027,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0052,0.0027,0.9905,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0154,0.5154,0.4684,0.0009,Data Engineering and Data Platform
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.2321,0.0019,0.7152,0.0508,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Business Analyst,Data / BI Analyst,Mid,On-site,0.0036,0.0015,0.994,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Business Analyst,Data / BI Analyst,Entry,On-site,0.007,0.0037,0.9871,0.0021,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.0046,0.0026,0.0019,0.9909,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Retail Data Analyst,Data / BI Analyst,Entry,On-site,0.0051,0.0028,0.9905,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topcv,Chief Technology Officer,Other,Senior+,On-site,0.0035,0.8995,0.0959,0.0011,Data Engineering and Data Platform
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.993,0.0031,0.0022,0.0017,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.0055,0.003,0.0022,0.9893,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Engineer,Data Engineer,Mid,On-site,0.0036,0.9936,0.0015,0.0012,Data Engineering and Data Platform
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0041,0.0731,0.9215,0.0013,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0031,0.0017,0.9942,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,Robot Operations & Data Quality Control,Other,Entry,On-site,0.0052,0.0028,0.9904,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0041,0.0021,0.9927,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer Team Leader,AI Engineer,Senior+,On-site,0.4691,0.0018,0.3398,0.1893,Generative AI and LLM Application Development
+topcv,Business Intelligence Analyst,Data / BI Analyst,Mid,On-site,0.009,0.0058,0.9819,0.0033,"Business Intelligence, Reporting and Business Analytics"
+topcv,Solution Engineer,Other,Senior+,On-site,0.9963,0.0016,0.0012,0.0009,Generative AI and LLM Application Development
+topcv,AI Software Engineer,AI Engineer,Senior+,On-site,0.9932,0.003,0.0021,0.0017,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.3896,0.2597,0.1948,0.1558,Generative AI and LLM Application Development
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.0658,0.0034,0.0025,0.9284,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Agent Engineer,AI Engineer,Entry,Hybrid,0.6898,0.003,0.3054,0.0017,Generative AI and LLM Application Development
+topcv,AI Developer,AI Engineer,Mid,On-site,0.4388,0.0047,0.0034,0.5532,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Engineer,AI Engineer,Senior+,On-site,0.1153,0.0022,0.0016,0.8809,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Digital Transformation & AI Manager,AI Engineer,Senior+,On-site,0.123,0.5979,0.2744,0.0048,Data Engineering and Data Platform
+topcv,Agentic Engineer,AI Engineer,Senior+,On-site,0.9913,0.0038,0.0027,0.0022,Generative AI and LLM Application Development
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0032,0.1769,0.8189,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Team Lead,Other,Senior+,On-site,0.0034,0.002,0.9934,0.0012,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Expert,AI Engineer,Senior+,On-site,0.4616,0.0029,0.3711,0.1644,Generative AI and LLM Application Development
+topcv,Data Engineer,Data Engineer,Entry,On-site,0.2264,0.2518,0.216,0.3058,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Engineer,Data Engineer,Entry,On-site,0.0163,0.8016,0.178,0.0041,Data Engineering and Data Platform
+topcv,Software Engineer (AI/Blockchain),AI Engineer,Senior+,On-site,0.8481,0.1489,0.0017,0.0013,Generative AI and LLM Application Development
+topcv,BI Developer,Data / BI Analyst,Senior+,On-site,0.0034,0.5192,0.4762,0.0012,Data Engineering and Data Platform
+topcv,Data Labelling Lead,Other,Senior+,On-site,0.0051,0.0028,0.7672,0.2249,"Business Intelligence, Reporting and Business Analytics"
+topcv,CDP Operations Specialist,Other,Mid,On-site,0.0036,0.0019,0.9934,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer,AI Engineer,Mid,On-site,0.5723,0.0019,0.1767,0.2491,Generative AI and LLM Application Development
+topcv,AI Agent Developer,AI Engineer,Entry,On-site,0.4167,0.0017,0.5806,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Tech Lead,AI Engineer,Senior+,On-site,0.6067,0.0019,0.0014,0.3901,Generative AI and LLM Application Development
+topcv,Data Labeling Specialist,Other,Entry,On-site,0.0056,0.0034,0.7924,0.1986,"Business Intelligence, Reporting and Business Analytics"
+topcv,Technical Lead,Other,Senior+,On-site,0.2452,0.3318,0.4217,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineer,Data Engineer,Senior+,On-site,0.0069,0.9896,0.0019,0.0015,Data Engineering and Data Platform
+topcv,AI Enablement Designer,AI Engineer,Senior+,On-site,0.6674,0.003,0.3279,0.0017,Generative AI and LLM Application Development
+topcv,Image Data Processing Staff,Other,Entry,On-site,0.0064,0.0041,0.8014,0.1881,"Business Intelligence, Reporting and Business Analytics"
+topcv,GIS Engineer,Other,Entry,On-site,0.0058,0.0031,0.8124,0.1788,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0067,0.1307,0.861,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Mid,On-site,0.0025,0.0015,0.9952,0.0008,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Labeling Specialist,Other,Entry,On-site,0.0102,0.0056,0.981,0.0032,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst,Data / BI Analyst,Senior+,Hybrid,0.0067,0.0038,0.9873,0.0022,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Science Intern,Data Scientist,Entry,On-site,0.0039,0.0022,0.0016,0.9923,"Machine Learning, Deep Learning and Computer Vision"
+topcv,GIS Analyst,Data / BI Analyst,Entry,On-site,0.012,0.0052,0.9798,0.003,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Developer,AI Engineer,Mid,On-site,0.5973,0.4006,0.0012,0.0009,Generative AI and LLM Application Development
+topcv,AI Intern,AI Engineer,Entry,On-site,0.3669,0.002,0.63,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Engineering Leader,Data Engineer,Senior+,On-site,0.0027,0.9952,0.0012,0.0009,Data Engineering and Data Platform
+topcv,Data Administrator,Other,Entry,On-site,0.0026,0.0311,0.9654,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Governance Specialist,Other,Senior+,Unknown,0.3896,0.2597,0.1948,0.1558,Generative AI and LLM Application Development
+topcv,Big Data Engineer,Data Engineer,Entry,On-site,0.003,0.9105,0.0013,0.0851,Data Engineering and Data Platform
+topcv,AI Engineer,AI Engineer,Entry,On-site,0.7079,0.06,0.2309,0.0013,Generative AI and LLM Application Development
+topcv,AI Engineering Intern,AI Engineer,Entry,On-site,0.5302,0.4624,0.0041,0.0033,Generative AI and LLM Application Development
+topcv,Data Labeling Specialist,Other,Entry,On-site,0.0089,0.0055,0.6297,0.356,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Solutions Manager,AI Engineer,Senior+,On-site,0.8188,0.177,0.0024,0.0018,Generative AI and LLM Application Development
+topcv,Data Analyst,Data / BI Analyst,Entry,On-site,0.0041,0.0026,0.9918,0.0015,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Analyst Team Lead,Data / BI Analyst,Senior+,On-site,0.0063,0.0834,0.9081,0.0022,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Application Specialist,AI Engineer,Entry,On-site,0.188,0.0047,0.8046,0.0027,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Engineer Team Lead,AI Engineer,Senior+,On-site,0.7131,0.0014,0.2847,0.0008,Generative AI and LLM Application Development
+topcv,Computer Vision Engineer,ML Engineer,Entry,On-site,0.0045,0.0027,0.002,0.9909,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Data Labeling Specialist,AI Engineer,Entry,On-site,0.0086,0.0054,0.7883,0.1976,"Business Intelligence, Reporting and Business Analytics"
+topcv,Data Platform Engineer,Data Engineer,Entry,On-site,0.036,0.9607,0.0018,0.0015,Data Engineering and Data Platform
+topcv,Data Labeling Specialist,Other,Entry,On-site,0.0044,0.0025,0.9916,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topcv,AI Specialist,AI Engineer,Senior+,On-site,0.0113,0.9811,0.0042,0.0033,Data Engineering and Data Platform
+topcv,Image Data Labeling Specialist,Other,Entry,On-site,0.0111,0.0069,0.5145,0.4675,"Business Intelligence, Reporting and Business Analytics"
+topcv,Business Data Analyst,Data / BI Analyst,Mid,On-site,0.0033,0.1404,0.8553,0.001,"Business Intelligence, Reporting and Business Analytics"
+topcv,Database Administrator,Other,Mid,On-site,0.0032,0.9944,0.0013,0.001,Data Engineering and Data Platform
+topcv,AI/LLM Developer,AI Engineer,Entry,On-site,0.8102,0.0015,0.0011,0.1873,Generative AI and LLM Application Development
+topcv,AI Lead,AI Engineer,Senior+,On-site,0.9922,0.0034,0.0025,0.0019,Generative AI and LLM Application Development
+topcv,Data Scientist,Data Scientist,Senior+,On-site,0.0036,0.0913,0.4285,0.4765,"Machine Learning, Deep Learning and Computer Vision"
+topcv,AI Research & Application Intern,AI Engineer,Entry,On-site,0.0393,0.004,0.9543,0.0023,"Business Intelligence, Reporting and Business Analytics"
+topcv,Business Intelligence Supervisor,Data / BI Analyst,Mid,On-site,0.0051,0.2291,0.7641,0.0017,"Business Intelligence, Reporting and Business Analytics"
+topcv,Quantitative Researcher,Other,Entry,On-site,0.0045,0.0025,0.2361,0.7569,"Machine Learning, Deep Learning and Computer Vision"
+topcv,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0031,0.0019,0.9939,0.0011,"Business Intelligence, Reporting and Business Analytics"
+topdev,Data Services Consultant,Other,Senior+,Unknown,0.0024,0.9959,0.001,0.0008,Data Engineering and Data Platform
+topdev,AI Developer,AI Engineer,Mid,Unknown,0.9961,0.0017,0.0012,0.001,Generative AI and LLM Application Development
+topdev,AI Engineer,AI Engineer,Mid,On-site,0.9955,0.002,0.0014,0.0011,Generative AI and LLM Application Development
+topdev,Data Engineer,Data Engineer,Mid,On-site,0.0035,0.7248,0.0012,0.2706,Data Engineering and Data Platform
+topdev,Data Labeling Specialist,Other,Entry,On-site,0.0146,0.0089,0.4807,0.4958,"Machine Learning, Deep Learning and Computer Vision"
+topdev,Automation & AI Systems Engineer,AI Engineer,Senior+,Unknown,0.8667,0.1316,0.001,0.0007,Generative AI and LLM Application Development
+topdev,Data Engineer,Data Engineer,Mid,On-site,0.005,0.991,0.0022,0.0018,Data Engineering and Data Platform
+topdev,AI Software Engineer,AI Engineer,Senior+,Unknown,0.9441,0.0543,0.0009,0.0007,Generative AI and LLM Application Development
+topdev,Data Engineer,Data Engineer,Mid,On-site,0.0025,0.9954,0.0012,0.0009,Data Engineering and Data Platform
+topdev,Data Engineer,Data Engineer,Mid,Remote,0.0059,0.9901,0.0022,0.0017,Data Engineering and Data Platform
+topdev,Data Services Specialist,Other,Entry,Unknown,0.0022,0.8549,0.1421,0.0007,Data Engineering and Data Platform
+topdev,AI Application Senior Specialist,AI Engineer,Senior+,Unknown,0.0052,0.4055,0.2273,0.3621,Data Engineering and Data Platform
+topdev,Data Analyst & Fraud Detection Model Developer,Data / BI Analyst,Senior+,Unknown,0.0054,0.0034,0.4731,0.5181,"Machine Learning, Deep Learning and Computer Vision"
+topdev,Data Quality Management Specialist,Other,Entry,Unknown,0.0054,0.8398,0.1529,0.0019,Data Engineering and Data Platform
+topdev,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0035,0.002,0.9934,0.0012,"Business Intelligence, Reporting and Business Analytics"
+topdev,Data Engineer,Data Engineer,Mid,Unknown,0.005,0.1167,0.8767,0.0017,"Business Intelligence, Reporting and Business Analytics"
+topdev,AI Enablement Engineer,AI Engineer,Mid,Unknown,0.7385,0.0513,0.2097,0.0006,Generative AI and LLM Application Development
+topdev,Data Engineer,Data Engineer,Mid,On-site,0.0028,0.9513,0.001,0.0449,Data Engineering and Data Platform
+topdev,Customer Data Analyst,Data / BI Analyst,Mid,On-site,0.0048,0.0028,0.9908,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topdev,Data Analytics Lecturer,Data / BI Analyst,,Unknown,0.0064,0.004,0.4354,0.5542,"Machine Learning, Deep Learning and Computer Vision"
+topdev,Business Intelligence & Analytics Specialist,Data / BI Analyst,Senior+,On-site,0.0026,0.0016,0.9949,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topdev,Data Analyst,Data / BI Analyst,Entry,Unknown,0.0037,0.0023,0.9926,0.0013,"Business Intelligence, Reporting and Business Analytics"
+topdev,HRIS Administrator,Other,Senior+,Unknown,0.0039,0.0024,0.9923,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topdev,Data Processing Staff,Other,Entry,On-site,0.0088,0.0056,0.9824,0.0033,"Business Intelligence, Reporting and Business Analytics"
+topdev,Warehouse Data Operations Analyst,Data / BI Analyst,Entry,On-site,0.0044,0.0029,0.9911,0.0016,"Business Intelligence, Reporting and Business Analytics"
+topdev,Credit Risk Model Validation Specialist,Other,Senior+,On-site,0.1203,0.0017,0.877,0.0009,"Business Intelligence, Reporting and Business Analytics"
+topdev,Business Solutions Development Specialist,Other,Senior+,On-site,0.0042,0.0025,0.9919,0.0014,"Business Intelligence, Reporting and Business Analytics"
+topdev,Risk Model Developer,Other,Senior+,On-site,0.0052,0.0028,0.7787,0.2133,"Business Intelligence, Reporting and Business Analytics"
+topdev,Portfolio Management Specialist (Collection),Other,Senior+,Unknown,0.002,0.0012,0.9961,0.0007,"Business Intelligence, Reporting and Business Analytics"
+topdev,Labor Productivity Management Specialist,Other,Senior+,Unknown,0.0096,0.006,0.981,0.0034,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.9966,0.0015,0.0011,0.0008,Generative AI and LLM Application Development
+vietnamworks,Data Warehouse Engineer,Other,Mid,Unknown,0.0044,0.9921,0.0019,0.0015,Data Engineering and Data Platform
+vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.2539,0.0127,0.0009,0.7325,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Developer,AI Engineer,Mid,Unknown,0.2553,0.001,0.2292,0.5145,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Power BI Specialist,Data / BI Analyst,Senior+,Unknown,0.0028,0.7897,0.2068,0.0008,Data Engineering and Data Platform
+vietnamworks,Data Scientist,Data Scientist,Senior+,Unknown,0.1885,0.0024,0.4881,0.321,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.0937,0.0022,0.0016,0.9026,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Machine Learning Engineer,ML Engineer,Senior+,Unknown,0.0034,0.002,0.0014,0.9933,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Scientist,AI Engineer,Senior+,Unknown,0.9933,0.0029,0.0021,0.0017,Generative AI and LLM Application Development
+vietnamworks,Data Engineer,Data Engineer,Senior+,On-site,0.0042,0.9932,0.0014,0.0011,Data Engineering and Data Platform
+vietnamworks,Digital Asset Manager,Other,Mid,Unknown,0.1006,0.3142,0.584,0.0012,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Machine Learning Engineering Manager,ML Engineer,Senior+,Unknown,0.0029,0.0016,0.0011,0.9944,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Data Governance Manager,Other,Senior+,Hybrid,0.0052,0.4242,0.5691,0.0015,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Governance Expert,Other,Senior+,Unknown,0.0042,0.5593,0.435,0.0015,Data Engineering and Data Platform
+vietnamworks,Business Model Validation Analyst,Data / BI Analyst,Senior+,Unknown,0.007,0.0032,0.8222,0.1676,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Lake Manager,Other,Senior+,Unknown,0.0024,0.8808,0.0008,0.116,Data Engineering and Data Platform
+vietnamworks,Data Science Expert,Data Scientist,Senior+,Unknown,0.0032,0.0016,0.8407,0.1545,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Expert,AI Engineer,Senior+,Unknown,0.361,0.0026,0.5179,0.1185,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Business Intelligence Engineer,Data / BI Analyst,Senior+,Unknown,0.003,0.0019,0.9941,0.001,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Technology Department Manager,Other,Senior+,On-site,0.0025,0.4223,0.5744,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0044,0.5963,0.0621,0.3372,Data Engineering and Data Platform
+vietnamworks,Conversion Rate Optimization Specialist,Other,Senior+,Unknown,0.3628,0.0022,0.6336,0.0013,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Expert,AI Engineer,Senior+,Unknown,0.4508,0.0029,0.3357,0.2106,Generative AI and LLM Application Development
+vietnamworks,Data Modeler / Semantic Analyst,Data / BI Analyst,Senior+,Unknown,0.0022,0.7955,0.2016,0.0007,Data Engineering and Data Platform
+vietnamworks,AI Software Engineer,AI Engineer,Senior+,Unknown,0.8594,0.0014,0.001,0.1383,Generative AI and LLM Application Development
+vietnamworks,Senior Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0036,0.0022,0.9929,0.0013,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Master Data Management Specialist,Other,Senior+,Unknown,0.005,0.0033,0.9899,0.0018,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Scientist,Data Scientist,Mid,Unknown,0.0037,0.0024,0.6003,0.3936,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Machine Learning Operations Engineer,ML Engineer,Senior+,Unknown,0.0052,0.3059,0.3413,0.3476,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Research Team Lead,AI Engineer,Senior+,On-site,0.0399,0.0015,0.1254,0.8332,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Audit Data Analytics Specialist,Data / BI Analyst,Mid,On-site,0.002,0.3829,0.6145,0.0005,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Fraud System Analyst,Data / BI Analyst,Senior+,Unknown,0.0028,0.0014,0.995,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.0423,0.0016,0.0012,0.9549,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Engineer,AI Engineer,Entry,On-site,0.1216,0.0019,0.0014,0.875,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0022,0.0013,0.9958,0.0007,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.9036,0.0879,0.0048,0.0037,Generative AI and LLM Application Development
+vietnamworks,HR System & Reporting Specialist,Data / BI Analyst,Mid,Unknown,0.0029,0.0015,0.9947,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Business Data Analyst,Data / BI Analyst,Senior+,On-site,0.0045,0.0821,0.9121,0.0014,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0055,0.1027,0.89,0.0018,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Credit Risk Management Deputy Head,Other,Senior+,On-site,0.0035,0.0021,0.9932,0.0012,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Governance Specialist,Other,Mid,On-site,0.0027,0.6907,0.3058,0.0008,Data Engineering and Data Platform
+vietnamworks,IT Specialist,Other,Mid,Unknown,0.1647,0.192,0.6426,0.0007,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0016,0.001,0.9969,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0055,0.003,0.9899,0.0017,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Management Information Systems Specialist,Other,Senior+,Unknown,0.0028,0.0015,0.9949,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst Engineer,Data / BI Analyst,Mid,Unknown,0.0026,0.4206,0.4799,0.0968,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Research & Teaching Assistant,Other,Mid,On-site,0.0032,0.0018,0.6521,0.3429,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Research and Teaching Assistant in Business Analytics and Information Systems,Data / BI Analyst,Mid,On-site,0.0032,0.0014,0.8579,0.1374,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Mid,On-site,0.0066,0.739,0.2529,0.0015,Data Engineering and Data Platform
+vietnamworks,Data Platform Engineer,Data Engineer,Senior+,Unknown,0.0033,0.9947,0.0011,0.0009,Data Engineering and Data Platform
+vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0019,0.9967,0.0008,0.0006,Data Engineering and Data Platform
+vietnamworks,Data Governance Specialist,Other,Senior+,Hybrid,0.0026,0.4476,0.549,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,On-site,0.0075,0.0041,0.9861,0.0023,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,On-site,0.0082,0.0054,0.9833,0.0031,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Database Administration Supervisor,Other,Mid,Unknown,0.0032,0.9946,0.0013,0.001,Data Engineering and Data Platform
+vietnamworks,RPA Developer,Other,Mid,Unknown,0.0095,0.0036,0.9848,0.0021,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Developer,AI Engineer,Senior+,Unknown,0.711,0.2871,0.0011,0.0008,Generative AI and LLM Application Development
+vietnamworks,Head of Data Engineering,Data Engineer,Senior+,Unknown,0.0023,0.6417,0.3552,0.0008,Data Engineering and Data Platform
+vietnamworks,Quantum Algorithm Engineer,Other,Mid,Unknown,0.0153,0.0089,0.0066,0.9693,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,IT Engineer,Other,Mid,On-site,0.3205,0.3085,0.1244,0.2466,Generative AI and LLM Application Development
+vietnamworks,Data & Analytics Presales,Data / BI Analyst,Senior+,Unknown,0.2176,0.606,0.175,0.0014,Data Engineering and Data Platform
+vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0027,0.9954,0.0011,0.0008,Data Engineering and Data Platform
+vietnamworks,Head of Data Science,Data Scientist,Senior+,Unknown,0.0019,0.0011,0.86,0.137,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Solution Architect,Other,Senior+,Unknown,0.1947,0.8008,0.0025,0.002,Data Engineering and Data Platform
+vietnamworks,Solution Architect,Other,Senior+,Unknown,0.5182,0.4804,0.0008,0.0006,Generative AI and LLM Application Development
+vietnamworks,Head of Insights and Analytics,Data / BI Analyst,Senior+,Hybrid,0.224,0.205,0.5705,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Forward Deployed Engineer,Other,Mid,Unknown,0.6743,0.1539,0.1712,0.0006,Generative AI and LLM Application Development
+vietnamworks,Data Scientist,Data Scientist,Mid,Unknown,0.0046,0.0026,0.2697,0.7231,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0039,0.0026,0.9921,0.0015,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0049,0.0029,0.9904,0.0017,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Business Customer Data Analyst,Data / BI Analyst,Entry,Unknown,0.0068,0.004,0.9869,0.0023,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Insurance Data Analyst,Data / BI Analyst,Senior+,Unknown,0.002,0.0011,0.9963,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,LLMOps Engineer,AI Engineer,Senior+,On-site,0.3845,0.0017,0.0012,0.6126,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Operations Specialist,AI Engineer,Mid,Unknown,0.8735,0.051,0.0735,0.002,Generative AI and LLM Application Development
+vietnamworks,Reporting Data Analyst,Data / BI Analyst,Senior+,On-site,0.004,0.0026,0.9918,0.0015,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0049,0.1243,0.8692,0.0016,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Sales Business Intelligence Specialist,Data / BI Analyst,Mid,Unknown,0.0028,0.5495,0.4467,0.001,Data Engineering and Data Platform
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0045,0.4447,0.5492,0.0016,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,HR Data Analyst,Data / BI Analyst,Mid,On-site,0.0024,0.0014,0.9955,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.1132,0.2476,0.6386,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0042,0.0883,0.9061,0.0015,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0037,0.8383,0.1567,0.0013,Data Engineering and Data Platform
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.7723,0.2252,0.0014,0.0011,Generative AI and LLM Application Development
+vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.0044,0.0027,0.0019,0.991,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.4641,0.1236,0.1303,0.282,Generative AI and LLM Application Development
+vietnamworks,Data Engineer,Data Engineer,Mid,On-site,0.0045,0.9925,0.0017,0.0013,Data Engineering and Data Platform
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.9979,0.0009,0.0007,0.0005,Generative AI and LLM Application Development
+vietnamworks,Master Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0019,0.0891,0.9083,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data AI Specialist,AI Engineer,Senior+,Unknown,0.0733,0.0049,0.9192,0.0027,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,BI Developer / Data Analyst,Data / BI Analyst,Mid,On-site,0.0211,0.4282,0.5496,0.0011,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Business Growth & Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0017,0.0011,0.9966,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Scientist,Data Scientist,Senior+,Unknown,0.4665,0.0019,0.3817,0.1499,Generative AI and LLM Application Development
+vietnamworks,Data Analyst Lead,Data / BI Analyst,Senior+,Unknown,0.0022,0.183,0.8142,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineering & Governance Manager,Data Engineer,Senior+,Unknown,0.0043,0.5653,0.4291,0.0013,Data Engineering and Data Platform
+vietnamworks,AI Engineer,AI Engineer,Mid,On-site,0.814,0.0015,0.0011,0.1834,Generative AI and LLM Application Development
+vietnamworks,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0025,0.0014,0.9953,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Business Data Analyst,Data / BI Analyst,Mid,Unknown,0.0024,0.0014,0.9954,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0047,0.4307,0.5629,0.0016,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0036,0.8061,0.0015,0.1888,Data Engineering and Data Platform
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0068,0.0035,0.9879,0.0017,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Financial Data Management Specialist (MIS),Other,Mid,Unknown,0.0039,0.0021,0.9928,0.0012,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Senior+,On-site,0.7613,0.0025,0.2347,0.0014,Generative AI and LLM Application Development
+vietnamworks,Data and Analytics Deputy Manager,Data / BI Analyst,Senior+,Unknown,0.0118,0.4245,0.5599,0.0038,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Hybrid,0.143,0.4872,0.3673,0.0025,Data Engineering and Data Platform
+vietnamworks,Data Architecture & Platform Manager,Data Engineer,Senior+,Unknown,0.0021,0.9963,0.0009,0.0007,Data Engineering and Data Platform
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0069,0.2462,0.7451,0.0018,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Control Manager,Other,Senior+,Unknown,0.0038,0.0025,0.9923,0.0014,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Governance and Operations Manager,Other,Senior+,Unknown,0.0021,0.5393,0.458,0.0006,Data Engineering and Data Platform
+vietnamworks,AI Engineer - Robotics,AI Engineer,Mid,Unknown,0.0133,0.0077,0.0057,0.9733,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Engineer,AI Engineer,Mid,Remote,0.984,0.0071,0.005,0.0039,Generative AI and LLM Application Development
+vietnamworks,Data Engineer,Data Engineer,Mid,On-site,0.0047,0.992,0.0018,0.0015,Data Engineering and Data Platform
+vietnamworks,Operations Analyst,Data / BI Analyst,Mid,Unknown,0.2195,0.1987,0.5811,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Artificial Intelligence Engineer,AI Engineer,Senior+,On-site,0.0057,0.0033,0.1133,0.8777,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,AI Enablement Engineer,AI Engineer,Mid,Unknown,0.7151,0.0431,0.2412,0.0006,Generative AI and LLM Application Development
+vietnamworks,Deputy CEO of Technology,Other,Senior+,Unknown,0.0039,0.366,0.629,0.001,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0062,0.0033,0.9886,0.0019,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Master Data Maintenance Executive,Other,Mid,Unknown,0.0039,0.0024,0.9925,0.0013,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0028,0.9367,0.027,0.0335,Data Engineering and Data Platform
+vietnamworks,AI Solution Engineer,AI Engineer,Mid,Unknown,0.5795,0.4185,0.0011,0.0009,Generative AI and LLM Application Development
+vietnamworks,Business Intelligence Analyst,Data / BI Analyst,Mid,Unknown,0.0032,0.0017,0.9941,0.001,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0038,0.9934,0.0016,0.0012,Data Engineering and Data Platform
+vietnamworks,Customer Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0047,0.0027,0.991,0.0016,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,CRM Data Analytics Manager,Data / BI Analyst,Senior+,On-site,0.0371,0.0011,0.9612,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0027,0.0018,0.9946,0.001,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data and AI Solution Architect,AI Engineer,Senior+,Unknown,0.0929,0.9052,0.0011,0.0009,Data Engineering and Data Platform
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0033,0.0019,0.9938,0.0011,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Business Intelligence Specialist,Data / BI Analyst,Senior+,On-site,0.003,0.3558,0.6404,0.0008,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Senior+,Unknown,0.8905,0.1071,0.0013,0.001,Generative AI and LLM Application Development
+vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0035,0.9937,0.0016,0.0012,Data Engineering and Data Platform
+vietnamworks,Business Intelligence Analyst,Data / BI Analyst,Senior+,Unknown,0.005,0.0023,0.9914,0.0013,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,BI Reporting Specialist,Data / BI Analyst,Senior+,Unknown,0.0034,0.3197,0.6758,0.0011,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Senior+,Unknown,0.0046,0.992,0.0019,0.0015,Data Engineering and Data Platform
+vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0037,0.633,0.362,0.0013,Data Engineering and Data Platform
+vietnamworks,Business Intelligence & Process Automation Specialist,Data / BI Analyst,Mid,Unknown,0.0036,0.3496,0.6459,0.0009,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Entry,Unknown,0.0049,0.7916,0.202,0.0014,Data Engineering and Data Platform
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.228,0.0029,0.0606,0.7085,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Power Platform & BI Developer,Data / BI Analyst,Mid,On-site,0.1609,0.3774,0.4605,0.0013,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0722,0.0021,0.9245,0.0012,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Administrator,Other,Entry,Unknown,0.0069,0.0043,0.9864,0.0024,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Senior+,Unknown,0.0027,0.0018,0.9945,0.001,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Trade Analytics & Business Insights Manager,Data / BI Analyst,Senior+,Unknown,0.0023,0.0011,0.9961,0.0006,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Engineer,Data Engineer,Mid,Unknown,0.0041,0.9928,0.0018,0.0014,Data Engineering and Data Platform
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,Unknown,0.0034,0.0021,0.9933,0.0012,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analyst,Data / BI Analyst,Entry,Unknown,0.1406,0.0708,0.7877,0.0009,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,SAP Master Data Specialist,Other,Mid,Unknown,0.0041,0.0025,0.9919,0.0015,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Analysis Supervisor,Other,Mid,Unknown,0.0033,0.0021,0.9935,0.0011,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,AI Engineer,AI Engineer,Mid,Unknown,0.5084,0.271,0.0019,0.2188,Generative AI and LLM Application Development
+vietnamworks,AI Voice Data Contributor,AI Engineer,Entry,Remote,0.0105,0.005,0.4531,0.5314,"Machine Learning, Deep Learning and Computer Vision"
+vietnamworks,Data Analyst,Data / BI Analyst,Mid,On-site,0.0081,0.0043,0.9852,0.0024,"Business Intelligence, Reporting and Business Analytics"
+vietnamworks,Data Quality Management Specialist,Other,Entry,Unknown,0.0048,0.8127,0.1807,0.0018,Data Engineering and Data Platform
