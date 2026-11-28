@@ -55,4 +55,5 @@ The K sweep in notebook 03 takes several minutes and is cached in `outputs/k_swe
 - LDA is a bag-of-words model; topics are interpretations, not ground truth.
 
 ## Use of AI tools
-*(Fill in honestly and according to your course rules.)*
+- ChatGPT: was used for planning and writing the report and slides, and for some code snippets (e.g. `src/prep.py`). Helped me to understand LDA and coherence score, and planning next steps in the notebooks. I prompted it to explain concepts, summarize my own text, and suggest code snippets.
+- Claude: was used for major code suggestions in all 4 notebooks, and for some code snippets (e.g. `src/prep.py`).
